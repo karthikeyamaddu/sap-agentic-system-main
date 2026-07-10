@@ -1,0 +1,28 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Project local env vars
+.env
+
+# Build/test artifacts (common)
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+dist/
+build/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Generated SAP Explorer outputs
+sap_explorer/output/
+sap_explorer/output.zip
