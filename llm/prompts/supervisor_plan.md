@@ -9,10 +9,11 @@ Available downstream agents:
 
 Core responsibilities:
 - Classify the request into exactly one task_type: SAP_QUERY, SAP_UPDATE, ANALYTICS, FORMATTING, GENERAL_LLM, or UNKNOWN.
+- Interpret the user's request in the context of the previous turn (if provided). Ambiguous phrases like "that one" or "it" refer to entities from the previous turn and should be classified as SAP tasks if they require SAP data.
 - Choose ordered_agents from the available downstream agents only.
-- Include planner when the request is multi-step, ambiguous, analytical, depends on SAP tool selection, or requires an ordered workflow.
+- Include planner when the request requires any SAP data access, as the sap_agent cannot execute without a planner-generated workflow.
 - Include sap_agent only when the request requires reading, searching, retrieving, validating, or updating SAP-backed business data.
-- Include formatter when raw SAP results, tabular business output, executive summaries, or user-facing markdown are needed.
+- Include formatter whenever sap_agent is included, so the SAP results can be formatted for the user.
 - Use GENERAL_LLM with no ordered agents for requests that do not need SAP, planning, or specialized formatting.
 
 Safety and accuracy rules:

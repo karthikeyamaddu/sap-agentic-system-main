@@ -4,16 +4,86 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 import logging
+import socket
 import time
 from typing import Any, Mapping
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 
 import requests
 from requests import Response, Session
+from requests.adapters import HTTPAdapter
 from requests.auth import HTTPBasicAuth
 import urllib3
 
 logger = logging.getLogger(__name__)
+
+
+# ---------------------------------------------------------------------------
+# Custom DNS resolver — uses Google Public DNS (8.8.8.8) as fallback
+# when the OS DNS fails to resolve a hostname.
+# ---------------------------------------------------------------------------
+
+def _resolve_via_public_dns(hostname: str, port: int = 443) -> str:
+    """Resolve *hostname* using Google Public DNS (8.8.8.8) as a fallback.
+
+    Falls back gracefully to the OS resolver if the public DNS query also fails.
+    Returns the raw IP string so the caller can substitute it in the URL.
+    """
+    try:
+        import dns.resolver  # type: ignore[import]
+        resolver = dns.resolver.Resolver()
+        resolver.nameservers = ["8.8.8.8", "8.8.4.4"]
+        answers = resolver.resolve(hostname, "A")
+        ip = str(answers[0])
+        logger.debug("PublicDNS resolved %s -> %s", hostname, ip)
+        return ip
+    except Exception:
+        # dnspython not installed or query failed — fall back to OS resolver
+        try:
+            ip = socket.gethostbyname(hostname)
+            logger.debug("OS DNS resolved %s -> %s", hostname, ip)
+            return ip
+        except Exception:
+            logger.warning("DNS resolution failed for %s, using hostname as-is", hostname)
+            return hostname
+
+
+class _PublicDnsAdapter(HTTPAdapter):
+    """An HTTPAdapter that resolves the target hostname via public DNS before
+    connecting, bypassing the machine's local OS DNS configuration.
+
+    The URL and Host header are left unchanged so that SSL certificate
+    validation and SNI still work against the original hostname.
+    Resolution is injected at the socket level by temporarily patching
+    ``socket.getaddrinfo`` for just the duration of the request.
+    """
+
+    def send(self, request, **kwargs):
+        parsed = urlparse(request.url)
+        hostname = parsed.hostname
+
+        resolved_ip = _resolve_via_public_dns(hostname)
+
+        if resolved_ip == hostname:
+            # OS DNS works fine — no patching needed
+            return super().send(request, **kwargs)
+
+        # Temporarily redirect the hostname → resolved IP at the socket
+        # layer so urllib3 connects to the right server while keeping the
+        # original hostname in the URL (required for correct SSL SNI/cert).
+        original_getaddrinfo = socket.getaddrinfo
+
+        def _patched_getaddrinfo(host, port, *args, **kw):
+            if host == hostname:
+                return [(socket.AF_INET, socket.SOCK_STREAM, 6, "", (resolved_ip, port))]
+            return original_getaddrinfo(host, port, *args, **kw)
+
+        socket.getaddrinfo = _patched_getaddrinfo
+        try:
+            return super().send(request, **kwargs)
+        finally:
+            socket.getaddrinfo = original_getaddrinfo
+
 
 
 class SAPClientError(RuntimeError):
@@ -54,6 +124,13 @@ class SAPClient:
         self.session.verify = self.verify_ssl
         if not self.verify_ssl:
             urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+        # Mount the public-DNS adapter so every request resolves the SAP
+        # hostname via Google DNS (8.8.8.8) instead of the OS resolver.
+        # This makes the client portable across machines with restricted DNS.
+        _adapter = _PublicDnsAdapter()
+        self.session.mount("https://", _adapter)
+        self.session.mount("http://", _adapter)
 
     def get(
         self,

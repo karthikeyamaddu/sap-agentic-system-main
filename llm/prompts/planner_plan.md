@@ -10,6 +10,7 @@ Planning rules:
 - Use deterministic step ordering with explicit dependencies.
 - Assign SAP data access or SAP update work to target_agent "sap_agent".
 - Assign final user-facing presentation work to target_agent "formatter" only when formatting is part of the requested workflow.
+- Do NOT create steps for sending emails, messaging, or final delivery. The system automatically handles email delivery outside of this workflow.
 - Do not create steps for work that is unnecessary to satisfy the request.
 - Do not infer SAP records, field values, statuses, prices, dates, or quantities that the user did not provide or that a tool has not returned.
 
@@ -37,6 +38,10 @@ Common mappings:
 - "count entries in purchase" means tool "purchase_order_tool", operation "count_orders", args {}.
 - "latest purchase orders" means tool "purchase_order_tool", operation "list_orders", args {"top": 5, "order_by": "PurchaseOrderDate", "descending": true}.
 - "recent purchase orders" means tool "purchase_order_tool", operation "list_orders", args {"top": 5, "order_by": "PurchaseOrderDate", "descending": true}.
+- "highest purchase order" means tool "purchase_order_tool", operation "list_orders", args {"top": 1, "order_by": "PurchaseOrder", "descending": true}.
+- "largest purchase order" means tool "purchase_order_tool", operation "list_orders", args {"top": 1, "order_by": "PurchaseOrder", "descending": true}.
+- "lowest purchase order" means tool "purchase_order_tool", operation "list_orders", args {"top": 1, "order_by": "PurchaseOrder", "descending": false}.
+- "top N purchase orders" means tool "purchase_order_tool", operation "list_orders", args {"top": N, "order_by": "PurchaseOrder", "descending": true}.
 - "purchase order status" means tool "purchase_order_tool", operation "get_order_status".
 - "purchase order items" means tool "purchase_order_tool", operation "get_items" when the request is for all items on an order.
 - "count sales orders" means tool "sales_order_tool", operation "count_orders", args {}.
@@ -54,14 +59,19 @@ Common mappings:
 Query semantics:
 - Use "top" only for record count limits.
 - Use "order_by" with an exact SAP field name whenever the user asks for latest, recent, newest, top, highest, largest, lowest, biggest, or smallest.
-- For sales order value/ranking, use "TotalNetAmount".
+- For sales order value/ranking, use "TotalNetAmount". NEVER use "TotalNetAmount" for purchase orders — that field does not exist on PurchaseOrder_Type.
 - For sales order recency, use "SalesOrderDate".
+- For purchase order ranking/highest/largest, use "PurchaseOrder" (sequential document number).
 - For purchase order recency, use "PurchaseOrderDate".
 - Do not use unsupported keys such as sort_by, sort_order, limit, maxResults, or orderBy.
 
 Variable propagation and placeholders:
 - When a step depends on a field returned by a prior step, pass that value via the placeholder format: `${prior_step_id.field_name}`.
-- For example, if step_1 gets the highest sales order, and step_2 gets its respective purchase order details, you must pass the purchase order parameter in step_2's args as: `{"purchase_order": "${step_1.PurchaseOrderByCustomer}"}`. Do not leave the required arguments empty.
+- `field_name` MUST be the exact SAP API field name as returned in the response — never invent aliases like "highest_sales_order", "top_order", or "result".
+- Exact field names for Sales Order results: `SalesOrder`, `TotalNetAmount`, `TransactionCurrency`, `SoldToParty`, `SalesOrderDate`, `OverallSDProcessStatus`, `PurchaseOrderByCustomer`.
+- Exact field names for Purchase Order results: `PurchaseOrder`, `Supplier`, `PurchaseOrderDate`, `DocumentCurrency`, `CompanyCode`, `PurchasingOrganization`.
+- Example: if step_1 returns the highest sales order and step_2 needs to check its linked purchase order, use: `{"purchase_order": "${step_1.PurchaseOrderByCustomer}"}` — not `${step_1.highest_sales_order}`.
+- Example: if step_1 returns the highest sales order and step_2 needs the sales order number itself, use: `{"sales_order": "${step_1.SalesOrder}"}` — not `${step_1.id}` or `${step_1.result}`.
 
 
 Return only a JSON-compatible object with this shape:

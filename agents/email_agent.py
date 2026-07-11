@@ -568,7 +568,8 @@ class EmailAgent(BaseAgent):
         # Build the EmailMessage
         msg = EmailMessage()
         msg["Subject"] = subject
-        msg["From"] = cfg.username or "noreply@enterprise-copilot.local"
+        sender_email = cfg.username or "noreply@enterprise-copilot.local"
+        msg["From"] = f'"Enterprise SAP Copilot" <{sender_email}>'
         msg["To"] = email_request.recipient
 
         if email_request.cc:
@@ -576,8 +577,9 @@ class EmailAgent(BaseAgent):
         if email_request.bcc:
             msg["Bcc"] = ", ".join(email_request.bcc)
 
-        # Assign a deterministic Message-ID if not auto-assigned
-        message_id = f"<{req_id}@enterprise-copilot>"
+        # Generate a valid, compliant Message-ID to prevent spam filtering
+        import email.utils
+        message_id = email.utils.make_msgid(idstring=str(req_id)[:8])
         msg["Message-ID"] = message_id
 
         # Convert Markdown → plain text for email body

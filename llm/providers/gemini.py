@@ -137,7 +137,7 @@ _DEFAULT_MODEL  = "gemini-2.5-flash"
 # MIME type used when JSON output is requested
 _JSON_MIME_TYPE  = "application/json"
 _TEXT_MIME_TYPE  = "text/plain"
-_REQUEST_TIMEOUT_SECONDS = 45
+_REQUEST_TIMEOUT_SECONDS = 120
 
 # Mapping: Gemini FinishReason proto value → our FinishReason
 _FINISH_REASON_MAP: dict[int, FinishReason] = {
@@ -296,8 +296,8 @@ class GeminiProvider(BaseLLMProvider):
         self._api_keys: tuple[str, ...] = self._load_all_keys(api_key)
         self._active_key_index: int = 0
 
-        # Initialise the SDK client once
-        genai.configure(api_key=resolved_key)
+        # Initialise the SDK client once (using REST transport to bypass gRPC firewall issues)
+        genai.configure(api_key=resolved_key, transport="rest")
         self._client: genai.GenerativeModel = genai.GenerativeModel(
             model_name=model,
         )

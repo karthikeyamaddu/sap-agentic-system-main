@@ -54,6 +54,7 @@ from llm.exceptions import LLMConfigurationError
 from llm.models import GenerationConfig
 from llm.prompt_manager import PromptManager
 from llm.providers.gemini import GeminiProvider
+from llm.providers.groq import GroqProvider
 
 logger = logging.getLogger(__name__)
 
@@ -365,10 +366,11 @@ class LLMFactory:
 
 
 # ---------------------------------------------------------------------------
-# Auto-register GeminiProvider at module load
+# Auto-register Providers at module load
 # ---------------------------------------------------------------------------
 
 LLMFactory.register_provider("gemini", GeminiProvider)
+LLMFactory.register_provider("groq", GroqProvider)
 
 
 # ---------------------------------------------------------------------------
