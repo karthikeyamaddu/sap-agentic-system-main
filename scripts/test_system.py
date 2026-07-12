@@ -5,6 +5,7 @@ Dynamic execution router for testing agent routing based on Supervisor output.
 import os
 import pathlib
 import sys
+import time
 import uuid
 
 # Load environment
@@ -71,23 +72,25 @@ def main():
         if not prompt.strip():
             continue
 
-        # Recall memory context
-        context = memory.recall()
-        history_text = ""
-        if context.last_user_prompt:
-            history_text = (
-                f"--- PREVIOUS TURN CONTEXT ---\n"
-                f"User asked: {context.last_user_prompt}\n"
-                f"System replied: {context.last_assistant_response}\n"
-                f"-----------------------------\n\n"
-            )
+        # Inject structured memory context if any prior turns exist
+        context_block = memory.build_context_string()
+        if context_block:
+            print("\n[Memory] Injecting context into prompt:")
+            print("-" * 40)
+            print(context_block)
+            print("-" * 40)
+        user_prompt_with_context = (
+            context_block + "\n\n" + prompt if context_block else prompt
+        )
 
         # We pass a recipient in the metadata so EmailAgent knows who to send to if it triggers
         request = LLMRequest(
-            user_prompt=history_text + prompt if history_text else prompt, 
+            user_prompt=user_prompt_with_context,
             request_id=str(uuid.uuid4()),
-            metadata={"recipient": "karthikeyamaddu@gmail.com"}  
+            metadata={"recipient": "karthikeyamaddu@gmail.com"}
         )
+
+        turn_start = time.perf_counter()
         
         print("\n[Supervisor] Analyzing request...")
         try:
@@ -153,13 +156,23 @@ def main():
             print(f"\n[Error] Agent execution failed: {e}")
             continue
 
-        # Remember this turn for the next loop
+        # Remember this turn with rich metadata
         if final_response:
+            turn_ms = round((time.perf_counter() - turn_start) * 1000, 1)
             memory.remember(
                 user_prompt=prompt,
-                assistant_response=final_response[:500] + "..." if len(final_response) > 500 else final_response,
-                entity_ids=tuple(e.get("id", "") for e in final_entities),
-                entity_names=tuple(e.get("name", "") for e in final_entities)
+                assistant_response=(
+                    final_response[:500] + "..."
+                    if len(final_response) > 500
+                    else final_response
+                ),
+                metadata={
+                    "task_type": plan.task_type.name,
+                    "agent_chain": list(plan.ordered_agents),
+                    "provider": provider_name,
+                    "model": model_name or "Default",
+                    "execution_time_ms": turn_ms,
+                },
             )
 
 if __name__ == "__main__":

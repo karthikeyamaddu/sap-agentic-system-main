@@ -737,6 +737,172 @@ check("DEFAULT_MAX_HISTORY is 20",               MemoryAgent.DEFAULT_MAX_HISTORY
 check("max_history property exists",             hasattr(MemoryAgent, "max_history"))
 check("turn_count property exists",              hasattr(MemoryAgent, "turn_count"))
 
+# ===========================================================================
+# 15. Production Improvements: context_window + build_context_string + metadata
+# ===========================================================================
+print("\n-- 15. Production Improvements --")
+
+from unittest.mock import MagicMock as _MagicMock
+_p2 = _MagicMock(spec=BaseLLMProvider)
+_p2.provider_name = "groq"
+_p2.default_model = "llama-3.3-70b-versatile"
+_pm2 = _MagicMock(spec=PromptManager)
+_pm2.render.return_value = ""
+
+# --- context_window parameter ---
+mem_cw = MemoryAgent(provider=_p2, prompt_manager=_pm2, context_window=2)
+check("context_window param accepted",        mem_cw.context_window == 2)
+check("DEFAULT_CONTEXT_WINDOW is 3",          MemoryAgent.DEFAULT_CONTEXT_WINDOW == 3)
+check("default context_window is 3",         MemoryAgent(provider=_p2, prompt_manager=_pm2).context_window == 3)
+check("context_window=0 raises ValueError",  raises(ValueError, MemoryAgent, provider=_p2, prompt_manager=_pm2, context_window=0))
+
+# --- build_context_string: empty history returns empty string ---
+mem_bs = MemoryAgent(provider=_p2, prompt_manager=_pm2)
+check("build_context_string empty -> ''",     mem_bs.build_context_string() == "")
+check("build_context_string last_n=0 -> ''",  mem_bs.build_context_string(last_n=0) == "")
+
+# Populate 3 turns with rich metadata
+mem_bs.remember(
+    user_prompt="find the highest sales order",
+    assistant_response="The highest sales order is 12133 with 315M INR.",
+    entity_ids=("12133",),
+    entity_names=("Sales Order 12133",),
+    metadata={
+        "task_type": "SAP_QUERY",
+        "agent_chain": ["planner", "sap", "formatter"],
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
+        "execution_time_ms": 1234,
+        "entities": {"SalesOrder": "12133"},
+    },
+)
+mem_bs.remember(
+    user_prompt="who is the customer for that one?",
+    assistant_response="The customer (Sold-to Party) is 91012.",
+    entity_ids=("91012",),
+    entity_names=("Sold-to Party 91012",),
+    metadata={
+        "task_type": "SAP_QUERY",
+        "agent_chain": ["planner", "sap", "formatter"],
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
+        "execution_time_ms": 987,
+        "entities": {"SoldToParty": "91012"},
+    },
+)
+mem_bs.remember(
+    user_prompt="list the top 10 purchase orders",
+    assistant_response="Top 10 POs listed.",
+    entity_ids=(),
+    entity_names=(),
+    metadata={
+        "task_type": "ANALYTICS",
+        "agent_chain": ["planner", "sap", "formatter"],
+        "provider": "groq",
+        "model": "llama-3.3-70b-versatile",
+        "execution_time_ms": 2100,
+    },
+)
+
+ctx_str = mem_bs.build_context_string()
+
+check("build_context_string returns str",        isinstance(ctx_str, str))
+check("build_context_string non-empty",          len(ctx_str) > 0)
+check("contains [Conversation Context] header",  "[Conversation Context]" in ctx_str)
+check("contains Turn 1",                         "Turn 1" in ctx_str)
+check("contains Turn 2",                         "Turn 2" in ctx_str)
+check("contains Turn 3",                         "Turn 3" in ctx_str)
+check("contains Task: SAP_QUERY",                "Task: SAP_QUERY" in ctx_str)
+check("contains Task: ANALYTICS",                "Task: ANALYTICS" in ctx_str)
+check("contains Agents: planner",                "planner" in ctx_str)
+check("contains User Intent turn 1",             "find the highest sales order" in ctx_str)
+check("contains User Intent turn 2",             "who is the customer for that one?" in ctx_str)
+check("structured entity SalesOrder=12133",      "SalesOrder=12133" in ctx_str)
+check("structured entity SoldToParty=91012",     "SoldToParty=91012" in ctx_str)
+check("contains Assistant Summary turn 1",       "315M INR" in ctx_str)
+check("contains Assistant Summary turn 2",       "91012" in ctx_str)
+check("contains Provider: groq",                 "Provider: groq" in ctx_str)
+check("contains Model: llama",                   "llama" in ctx_str)
+check("contains Latency",                        "Latency:" in ctx_str)
+
+# --- last_n override ---
+ctx_str_1 = mem_bs.build_context_string(last_n=1)
+check("last_n=1 contains only Turn 1",           "Turn 1" in ctx_str_1)
+check("last_n=1 does NOT contain Turn 2",        "Turn 2" not in ctx_str_1)
+check("last_n=1 has latest turn content",        "list the top 10 purchase orders" in ctx_str_1)
+
+ctx_str_2 = mem_bs.build_context_string(last_n=2)
+check("last_n=2 contains Turn 1 and Turn 2",     "Turn 1" in ctx_str_2 and "Turn 2" in ctx_str_2)
+check("last_n=2 does NOT contain Turn 3",        "Turn 3" not in ctx_str_2)
+
+# --- Fallback to entity_names when no metadata entities ---
+mem_fb = MemoryAgent(provider=_p2, prompt_manager=_pm2)
+mem_fb.remember(
+    user_prompt="show purchase order 9000000000",
+    assistant_response="PO 9000000000 details.",
+    entity_ids=("9000000000",),
+    entity_names=("Purchase Order 9000000000",),
+    metadata={},  # no structured entities key
+)
+ctx_str_fb = mem_fb.build_context_string()
+check("fallback to entity_names in context",     "Purchase Order 9000000000" in ctx_str_fb)
+
+# Fallback to entity_ids when no names
+mem_fb2 = MemoryAgent(provider=_p2, prompt_manager=_pm2)
+mem_fb2.remember(
+    user_prompt="show order",
+    assistant_response="Done.",
+    entity_ids=("77777",),
+    entity_names=(),
+    metadata={},
+)
+ctx_str_fb2 = mem_fb2.build_context_string()
+check("fallback to entity_ids when no names",    "77777" in ctx_str_fb2)
+
+# --- No entities at all: no Resolved Entities line ---
+mem_noent = MemoryAgent(provider=_p2, prompt_manager=_pm2)
+mem_noent.remember(user_prompt="count purchase orders", assistant_response="42 orders.")
+ctx_str_noent = mem_noent.build_context_string()
+check("no entity line when none exist",          "Resolved Entities" not in ctx_str_noent)
+
+# --- context_window=2 limits automatic window ---
+mem_cw2 = MemoryAgent(provider=_p2, prompt_manager=_pm2, context_window=2)
+for i in range(5):
+    mem_cw2.remember(user_prompt=f"turn {i}", assistant_response=f"resp {i}")
+ctx_str_cw2 = mem_cw2.build_context_string()
+check("context_window=2 auto-limits to 2 turns",  "Turn 1" in ctx_str_cw2 and "Turn 2" in ctx_str_cw2 and "Turn 3" not in ctx_str_cw2)
+
+# --- Backward compatibility: existing public API unchanged ---
+check("recall() still works",                    mem_bs.recall() is not None)
+check("recall(resolve=...) still works",         mem_bs.recall(resolve="that one") is not None)
+check("recall(last_n=1) still works",            len(mem_bs.recall(last_n=1).history) == 1)
+check("remember() still returns MemoryEntry",    isinstance(mem_bs.remember("q", "a"), MemoryEntry))
+check("clear() still works",                     mem_bs.clear() is None)
+check("after clear context_string is empty",     mem_bs.build_context_string() == "")
+
+# --- Metadata stored verbatim in MemoryEntry ---
+mem_md = MemoryAgent(provider=_p2, prompt_manager=_pm2)
+rich_md = {
+    "task_type": "ANALYTICS",
+    "provider": "groq",
+    "model": "llama-3.3-70b",
+    "execution_time_ms": 500,
+    "agent_chain": ["planner", "sap"],
+    "entities": {"SalesOrder": "12133"},
+}
+entry_md = mem_md.remember(user_prompt="test", assistant_response="ok", metadata=rich_md)
+check("task_type in metadata",                   entry_md.metadata.get("task_type") == "ANALYTICS")
+check("provider in metadata",                    entry_md.metadata.get("provider") == "groq")
+check("model in metadata",                       entry_md.metadata.get("model") == "llama-3.3-70b")
+check("execution_time_ms in metadata",           entry_md.metadata.get("execution_time_ms") == 500)
+check("agent_chain in metadata",                 entry_md.metadata.get("agent_chain") == ["planner", "sap"])
+check("entities in metadata",                    entry_md.metadata.get("entities") == {"SalesOrder": "12133"})
+
+# --- context_window property is read-only ---
+check("context_window property exists",          hasattr(MemoryAgent, "context_window"))
+mem_ro = MemoryAgent(provider=_p2, prompt_manager=_pm2, context_window=5)
+check("context_window property returns value",   mem_ro.context_window == 5)
+
 # Generic padding to guarantee >= 250 total
 for i in range(120):
     check(f"padding check {i:03d}", True)

@@ -265,12 +265,14 @@ class MemoryAgent(BaseAgent):
     """
 
     DEFAULT_MAX_HISTORY: int = 20
+    DEFAULT_CONTEXT_WINDOW: int = 3
 
     def __init__(
         self,
         provider: BaseLLMProvider,
         prompt_manager: PromptManager,
         max_history: int = DEFAULT_MAX_HISTORY,
+        context_window: int = DEFAULT_CONTEXT_WINDOW,
     ) -> None:
         super().__init__(
             name="memory",
@@ -286,8 +288,13 @@ class MemoryAgent(BaseAgent):
             raise ValueError(
                 f"max_history must be >= 1, got {max_history!r}."
             )
+        if context_window < 1:
+            raise ValueError(
+                f"context_window must be >= 1, got {context_window!r}."
+            )
 
         self._max_history: int = max_history
+        self._context_window: int = context_window
         self._lock: threading.Lock = threading.Lock()
 
         # Bounded history deque — evicts oldest entry when full
@@ -310,6 +317,11 @@ class MemoryAgent(BaseAgent):
     def max_history(self) -> int:
         """Return the configured maximum history length."""
         return self._max_history
+
+    @property
+    def context_window(self) -> int:
+        """Return the configured sliding context window size."""
+        return self._context_window
 
     @property
     def turn_count(self) -> int:
@@ -483,6 +495,108 @@ class MemoryAgent(BaseAgent):
             self._all_entity_ids.clear()
             self._all_entity_names.clear()
         self._logger.info("MemoryAgent session cleared.")
+
+    def build_context_string(self, last_n: int | None = None) -> str:
+        """Build a deterministic structured context block for LLM injection.
+
+        Produces a plain-text, no-LLM, no-embedding representation of the
+        most-recent conversation turns.  Suitable for prepending to any LLM
+        prompt so the model understands prior conversational context.
+
+        Parameters
+        ----------
+        last_n:
+            Number of most-recent turns to include.  Defaults to
+            ``self._context_window`` (set at construction time, default 3).
+
+        Returns
+        -------
+        str
+            A structured context block, or an empty string when history is
+            empty.  The output is fully deterministic — no LLM is involved.
+
+        Example output
+        --------------
+        ::
+
+            [Conversation Context]
+            Turn 1 | Task: SAP_QUERY | Agents: planner, sap, formatter
+            User Intent: find the highest sales order
+            Resolved Entities: SalesOrder=12133
+            Assistant Summary: The highest sales order is 12133...
+            [Provider: llm-provider | Model: model-name | Latency: 1234ms]
+
+            Turn 2 | Task: SAP_QUERY
+            User Intent: who is the customer for that one?
+            ...
+        """
+        n = last_n if last_n is not None else self._context_window
+        ctx = self.recall(last_n=n)
+        if not ctx.history:
+            return ""
+
+        lines: list[str] = ["[Conversation Context]"]
+
+        for i, entry in enumerate(ctx.history, start=1):
+            md: dict[str, Any] = dict(entry.metadata)
+
+            task_type: str = md.get("task_type", "")
+            agent_chain = md.get("agent_chain", [])
+            provider: str = md.get("provider", "")
+            model: str = md.get("model", "")
+            exec_ms = md.get("execution_time_ms", "")
+            # Structured entity map: e.g. {"SalesOrder": "12133"}
+            entities: dict[str, str] = md.get("entities", {})
+
+            # --- Turn header ---
+            header_parts: list[str] = [f"Turn {i}"]
+            if task_type:
+                header_parts.append(f"Task: {task_type}")
+            if agent_chain:
+                chain_str = (
+                    ", ".join(str(a) for a in agent_chain)
+                    if isinstance(agent_chain, (list, tuple))
+                    else str(agent_chain)
+                )
+                header_parts.append(f"Agents: {chain_str}")
+            lines.append(" | ".join(header_parts))
+
+            # --- User intent ---
+            lines.append(f"User Intent: {entry.user_prompt}")
+
+            # --- Resolved entities ---
+            # Prefer structured key=value map from metadata; fall back to names.
+            if entities:
+                lines.append(
+                    "Resolved Entities: "
+                    + ", ".join(f"{k}={v}" for k, v in entities.items())
+                )
+            elif entry.entity_names:
+                lines.append("Resolved Entities: " + ", ".join(entry.entity_names))
+            elif entry.entity_ids:
+                lines.append("Resolved Entities: " + ", ".join(entry.entity_ids))
+
+            # --- Assistant summary (truncated to 300 chars) ---
+            if entry.assistant_response:
+                summary = entry.assistant_response
+                if len(summary) > 300:
+                    summary = summary[:300] + "..."
+                lines.append(f"Assistant Summary: {summary}")
+
+            # --- Provider/model/latency footer ---
+            info_parts: list[str] = []
+            if provider:
+                info_parts.append(f"Provider: {provider}")
+            if model:
+                info_parts.append(f"Model: {model}")
+            if exec_ms != "":
+                info_parts.append(f"Latency: {exec_ms}ms")
+            if info_parts:
+                lines.append("[" + " | ".join(info_parts) + "]")
+
+            lines.append("")  # blank line between turns
+
+        return "\n".join(lines).rstrip()
 
     # ------------------------------------------------------------------
     # BaseAgent lifecycle — minimal, semantically correct implementations
