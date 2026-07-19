@@ -387,3 +387,11 @@ python tests/_verify_notification_agent.py    # 505
 ```
 
 Grand total: **6,843 assertions**
+
+---
+
+## Future Addons
+
+| # | Feature | Context |
+|---|---|---|
+| 1 | **Multi-provider usage aggregation** | When implementing a multi-provider agentic system (where e.g. Planner uses Groq and Formatter uses Gemini), update `runtime/copilot.py` to collect provider instances from all agents, deduplicate by object identity, and sum `_session_*` fields across all unique providers before building the usage summary. Currently, all agents share one provider instance so this is not needed. |

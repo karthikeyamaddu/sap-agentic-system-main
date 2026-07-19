@@ -1,0 +1,70 @@
+{
+  "POInvoicingPlanItem_Type": [
+    "po invoicing plan item_type",
+    "po invoicing plan item_types"
+  ],
+  "POSubcontractingComponent_Type": [
+    "po subcontracting component_type",
+    "po subcontracting component_types"
+  ],
+  "PurOrderItemDeliveryAddress_Type": [
+    "pur order item delivery address_type",
+    "pur order item delivery address_types"
+  ],
+  "PurOrderItemPricingElement_Type": [
+    "pur order item pricing element_type",
+    "pur order item pricing element_types"
+  ],
+  "PurchaseOrderAccountAssignment_Type": [
+    "po account assignment_type",
+    "po account assignment_types",
+    "purchase order account assignment_type",
+    "purchase order account assignment_types"
+  ],
+  "PurchaseOrderInvoicingPlan_Type": [
+    "po invoicing plan_type",
+    "po invoicing plan_types",
+    "purchase order invoicing plan_type",
+    "purchase order invoicing plan_types"
+  ],
+  "PurchaseOrderItemNote_Type": [
+    "po item note_type",
+    "po item note_types",
+    "purchase order item note_type",
+    "purchase order item note_types"
+  ],
+  "PurchaseOrderItem_Type": [
+    "po item_type",
+    "po item_types",
+    "purchase order item_type",
+    "purchase order item_types"
+  ],
+  "PurchaseOrderNote_Type": [
+    "po note_type",
+    "po note_types",
+    "purchase order note_type",
+    "purchase order note_types"
+  ],
+  "PurchaseOrderPartner_Type": [
+    "po partner_type",
+    "po partner_types",
+    "purchase order partner_type",
+    "purchase order partner_types"
+  ],
+  "PurchaseOrderScheduleLine_Type": [
+    "po schedule line_type",
+    "po schedule line_types",
+    "purchase order schedule line_type",
+    "purchase order schedule line_types"
+  ],
+  "PurchaseOrderSupplierAddress_Type": [
+    "po supplier address_type",
+    "po supplier address_types",
+    "purchase order supplier address_type",
+    "purchase order supplier address_types"
+  ],
+  "PurchaseOrder_Type": [
+    "purchase order_type",
+    "purchase order_types"
+  ]
+}

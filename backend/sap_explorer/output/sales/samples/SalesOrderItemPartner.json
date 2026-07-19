@@ -1,0 +1,28 @@
+{
+  "@odata.context": "$metadata#SalesOrderItemPartner",
+  "@odata.metadataEtag": "W/\"20260701065542\"",
+  "value": [
+    {
+      "@odata.etag": "W/\"SADL-202401181306314301090C~20240118130631.4301090\"",
+      "SalesOrder": "8",
+      "SalesOrderItem": "10",
+      "PartnerFunction": "AG",
+      "Customer": "17100009",
+      "Supplier": "",
+      "Personnel": "0",
+      "ContactPerson": "0",
+      "SAP__Messages": []
+    },
+    {
+      "@odata.etag": "W/\"SADL-202401181306314301090C~20240118130631.4301090\"",
+      "SalesOrder": "8",
+      "SalesOrderItem": "10",
+      "PartnerFunction": "RE",
+      "Customer": "17100009",
+      "Supplier": "",
+      "Personnel": "0",
+      "ContactPerson": "0",
+      "SAP__Messages": []
+    }
+  ]
+}

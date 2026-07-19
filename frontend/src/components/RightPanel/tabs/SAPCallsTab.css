@@ -1,0 +1,195 @@
+.sap-calls-tab {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sap-calls-tab__empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+}
+
+/* ─── SAP Call Card ───────────────────────────────────────────────────────── */
+
+.sap-call {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* ─── Header ──────────────────────────────────────────────────────────────── */
+
+.sap-call__header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background var(--transition);
+}
+
+.sap-call__header:hover {
+  background: var(--bg-page);
+}
+
+.sap-call__header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sap-call__header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* ─── HTTP Method Badge ───────────────────────────────────────────────────── */
+
+.sap-call__method {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+}
+
+.method--get {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.method--post {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.method--put {
+  background: #fef9c3;
+  color: #ca8a04;
+}
+
+.method--patch {
+  background: #fce7f3;
+  color: #db2777;
+}
+
+.method--delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* ─── Endpoint ────────────────────────────────────────────────────────────── */
+
+.sap-call__endpoint {
+  font-size: var(--font-size-xs);
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ─── Status Code ─────────────────────────────────────────────────────────── */
+
+.sap-call__status-code {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  font-family: var(--font-mono);
+}
+
+.sap-call__status-code--ok {
+  color: var(--success);
+}
+
+.sap-call__status-code--error {
+  color: var(--error);
+}
+
+/* ─── Chevron ─────────────────────────────────────────────────────────────── */
+
+.sap-call__chevron {
+  color: var(--text-muted);
+  transition: transform var(--transition);
+  flex-shrink: 0;
+}
+
+.sap-call__chevron--open {
+  transform: rotate(180deg);
+}
+
+/* ─── Stats Row ───────────────────────────────────────────────────────────── */
+
+.sap-call__stats {
+  display: flex;
+  gap: 0;
+  border-top: 1px solid var(--border-light);
+}
+
+.sap-call__stat {
+  flex: 1;
+  padding: 7px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-right: 1px solid var(--border-light);
+}
+
+.sap-call__stat:last-child {
+  border-right: none;
+}
+
+.sap-call__stat-label {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.sap-call__stat-value {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+/* ─── JSON Block ──────────────────────────────────────────────────────────── */
+
+.sap-call__json-wrapper {
+  border-top: 1px solid var(--border-light);
+  padding: 12px;
+}
+
+.sap-call__json-label {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.sap-call__json {
+  background: #1e293b;
+  color: #e2e8f0;
+  padding: 12px;
+  border-radius: var(--radius);
+  font-size: 11px;
+  font-family: var(--font-mono);
+  overflow-x: auto;
+  line-height: 1.6;
+  margin: 0;
+}

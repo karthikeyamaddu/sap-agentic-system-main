@@ -1,0 +1,143 @@
+.execution-tab {
+  padding: 16px;
+}
+
+.execution-tab__empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+}
+
+/* ─── Pipeline ────────────────────────────────────────────────────────────── */
+
+.execution-tab__pipeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.execution-tab__step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.execution-tab__step--completed {
+  border-left: 3px solid var(--success);
+}
+
+.execution-tab__step--running {
+  border-left: 3px solid var(--running);
+  background: var(--running-bg);
+}
+
+.execution-tab__step--failed {
+  border-left: 3px solid var(--error);
+  background: var(--error-bg);
+}
+
+.execution-tab__step--pending {
+  border-left: 3px solid var(--pending);
+  opacity: 0.7;
+}
+
+/* ─── Step Icon ──────────────────────────────────────────────────────────── */
+
+.execution-tab__step-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.execution-tab__step--completed .execution-tab__step-icon {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.execution-tab__step--running .execution-tab__step-icon {
+  background: var(--running-bg);
+  color: var(--running);
+  animation: pulse-dot 1s ease-in-out infinite;
+}
+
+.execution-tab__step--failed .execution-tab__step-icon {
+  background: var(--error-bg);
+  color: var(--error);
+}
+
+.execution-tab__step--pending .execution-tab__step-icon {
+  background: var(--pending-bg);
+  color: var(--pending);
+}
+
+/* ─── Step Content ───────────────────────────────────────────────────────── */
+
+.execution-tab__step-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.execution-tab__step-name {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.execution-tab__step-details {
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* ─── Badge ──────────────────────────────────────────────────────────────── */
+
+.execution-tab__step-badge {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+  text-transform: capitalize;
+  flex-shrink: 0;
+}
+
+.execution-tab__step-badge--completed {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.execution-tab__step-badge--running {
+  background: var(--running-bg);
+  color: var(--running);
+}
+
+.execution-tab__step-badge--failed {
+  background: var(--error-bg);
+  color: var(--error);
+}
+
+.execution-tab__step-badge--pending {
+  background: var(--pending-bg);
+  color: var(--pending);
+}
+
+/* ─── Connector ──────────────────────────────────────────────────────────── */
+
+.execution-tab__connector {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 18px;
+  padding: 4px 0;
+  line-height: 1;
+}

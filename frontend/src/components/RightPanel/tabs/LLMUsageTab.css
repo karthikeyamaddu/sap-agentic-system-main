@@ -1,0 +1,151 @@
+.llm-usage-tab {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.llm-usage-tab__empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+}
+
+/* ─── Summary Bar ─────────────────────────────────────────────────────────── */
+
+.llm-usage-tab__summary {
+  display: flex;
+  background: var(--accent-light);
+  border: 1px solid rgba(37, 99, 235, 0.15);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.llm-usage-tab__summary-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 8px;
+  gap: 2px;
+}
+
+.llm-usage-tab__summary-divider {
+  width: 1px;
+  background: rgba(37, 99, 235, 0.15);
+  margin: 8px 0;
+}
+
+.llm-usage-tab__summary-value {
+  font-size: var(--font-size-md);
+  font-weight: 700;
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+
+.llm-usage-tab__summary-label {
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* ─── Record Card ─────────────────────────────────────────────────────────── */
+
+.llm-usage-record {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.llm-usage-record__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  background: var(--bg-page);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.llm-usage-record__call-label {
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.llm-usage-record__latency {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+}
+
+/* ─── Row ─────────────────────────────────────────────────────────────────── */
+
+.llm-usage-record__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.llm-usage-record__key {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.llm-usage-record__value {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.llm-usage-record__value--mono {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+}
+
+/* ─── Token Breakdown ─────────────────────────────────────────────────────── */
+
+.llm-usage-record__tokens {
+  display: flex;
+}
+
+.llm-usage-record__token-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 6px;
+  gap: 2px;
+  border-right: 1px solid var(--border-light);
+}
+
+.llm-usage-record__token-item:last-child {
+  border-right: none;
+}
+
+.llm-usage-record__token-item--total {
+  background: var(--bg-page);
+}
+
+.llm-usage-record__token-label {
+  font-size: var(--font-size-xs);
+  color: var(--text-muted);
+}
+
+.llm-usage-record__token-value {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.llm-usage-record__token-item--total .llm-usage-record__token-value {
+  color: var(--accent);
+}

@@ -1,0 +1,29 @@
+{
+  "@odata.context": "$metadata",
+  "value": [
+    {
+      "name": "SalesOrder",
+      "url": "SalesOrder"
+    },
+    {
+      "name": "SalesOrderItem",
+      "url": "SalesOrderItem"
+    },
+    {
+      "name": "SalesOrderItemPartner",
+      "url": "SalesOrderItemPartner"
+    },
+    {
+      "name": "SalesOrderItemPricingElement",
+      "url": "SalesOrderItemPricingElement"
+    },
+    {
+      "name": "SalesOrderPartner",
+      "url": "SalesOrderPartner"
+    },
+    {
+      "name": "SalesOrderPricingElement",
+      "url": "SalesOrderPricingElement"
+    }
+  ]
+}

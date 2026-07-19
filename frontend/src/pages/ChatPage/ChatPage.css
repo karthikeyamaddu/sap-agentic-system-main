@@ -1,0 +1,51 @@
+.chat-page {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg-page);
+}
+
+/* ─── Main Area ──────────────────────────────────────────────────────────── */
+
+.chat-page__main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+
+/* ─── Chat Area (between header and input) ───────────────────────────────── */
+
+.chat-page__body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* ─── Center Column ──────────────────────────────────────────────────────── */
+
+.chat-page__center {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+}
+
+/* ─── Right Panel Transition ─────────────────────────────────────────────── */
+
+.chat-page__right-panel {
+  overflow: hidden;
+  transition: width 200ms ease, min-width 200ms ease;
+}
+
+.chat-page__right-panel--open {
+  width: var(--right-panel-width);
+  min-width: var(--right-panel-width);
+}
+
+.chat-page__right-panel--closed {
+  width: 0;
+  min-width: 0;
+}

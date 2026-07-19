@@ -1,0 +1,57 @@
+{
+  "@odata.context": "$metadata",
+  "value": [
+    {
+      "name": "POSubcontractingComponent",
+      "url": "POSubcontractingComponent"
+    },
+    {
+      "name": "PurchaseOrder",
+      "url": "PurchaseOrder"
+    },
+    {
+      "name": "PurchaseOrderAccountAssignment",
+      "url": "PurchaseOrderAccountAssignment"
+    },
+    {
+      "name": "PurchaseOrderInvoicingPlan",
+      "url": "PurchaseOrderInvoicingPlan"
+    },
+    {
+      "name": "PurchaseOrderInvoicingPlanItem",
+      "url": "PurchaseOrderInvoicingPlanItem"
+    },
+    {
+      "name": "PurchaseOrderItem",
+      "url": "PurchaseOrderItem"
+    },
+    {
+      "name": "PurchaseOrderItemNote",
+      "url": "PurchaseOrderItemNote"
+    },
+    {
+      "name": "PurchaseOrderNote",
+      "url": "PurchaseOrderNote"
+    },
+    {
+      "name": "PurchaseOrderPartner",
+      "url": "PurchaseOrderPartner"
+    },
+    {
+      "name": "PurchaseOrderScheduleLine",
+      "url": "PurchaseOrderScheduleLine"
+    },
+    {
+      "name": "PurchaseOrderSupplierAddress",
+      "url": "PurchaseOrderSupplierAddress"
+    },
+    {
+      "name": "PurOrderItemDeliveryAddress",
+      "url": "PurOrderItemDeliveryAddress"
+    },
+    {
+      "name": "PurOrderItemPricingElement",
+      "url": "PurOrderItemPricingElement"
+    }
+  ]
+}

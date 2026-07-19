@@ -1,0 +1,92 @@
+.workflow-tab {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.workflow-tab__empty {
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+}
+
+/* ─── Step ────────────────────────────────────────────────────────────────── */
+
+.workflow-tab__step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  border-left: 3px solid var(--border);
+}
+
+.workflow-tab__step--completed { border-left-color: var(--success); }
+.workflow-tab__step--running   { border-left-color: var(--running); background: var(--running-bg); }
+.workflow-tab__step--failed    { border-left-color: var(--error); background: var(--error-bg); }
+.workflow-tab__step--pending   { border-left-color: var(--pending); opacity: 0.7; }
+
+/* ─── Step Number ─────────────────────────────────────────────────────────── */
+
+.workflow-tab__step-number {
+  width: 24px;
+  height: 24px;
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  font-size: var(--font-size-xs);
+  font-weight: 700;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.workflow-tab__step--completed .workflow-tab__step-number {
+  background: var(--success-bg);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+/* ─── Step Body ───────────────────────────────────────────────────────────── */
+
+.workflow-tab__step-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.workflow-tab__step-title {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.workflow-tab__step-desc {
+  font-size: var(--font-size-xs);
+  color: var(--text-secondary);
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+/* ─── Badge ───────────────────────────────────────────────────────────────── */
+
+.workflow-tab__step-badge {
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.workflow-tab__step-badge--completed { background: var(--success-bg); color: var(--success); }
+.workflow-tab__step-badge--running   { background: var(--running-bg); color: var(--running); }
+.workflow-tab__step-badge--failed    { background: var(--error-bg); color: var(--error); }
+.workflow-tab__step-badge--pending   { background: var(--pending-bg); color: var(--pending); }

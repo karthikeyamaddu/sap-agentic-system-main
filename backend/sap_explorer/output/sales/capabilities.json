@@ -1,0 +1,38 @@
+{
+  "SalesOrder_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "SalesOrderItem_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "SalesOrderItemPartner_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "SalesOrderItemPricingElmnt_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "SalesOrderPartner_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "SalesOrderPricingElement_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  }
+}

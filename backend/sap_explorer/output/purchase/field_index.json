@@ -1,0 +1,1542 @@
+{
+  "AccessNumberOfAccessSequence": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "AccountAssignmentCategory": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "AccountAssignmentNumber": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "AccountKeyForGLAccount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "AccrualsGLAccount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "AcctKeyForAccrualsGLAccount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "AcctLineFinalReason": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "AddressID": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AddressPersonID": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AddressRepresentationCode": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AddressSearchTerm1": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AddressSearchTerm2": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AddressTimeZone": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AddresseeFullName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "AllocationTable": [
+    "PurchaseOrderItem_Type"
+  ],
+  "AllocationTableItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ArticleCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "BOMItemCategory": [
+    "POSubcontractingComponent_Type"
+  ],
+  "BOMItemDescription": [
+    "POSubcontractingComponent_Type"
+  ],
+  "BOMItemText2": [
+    "POSubcontractingComponent_Type"
+  ],
+  "BR_CFOPCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "BR_IsProducedInHouse": [
+    "PurchaseOrderItem_Type"
+  ],
+  "BR_MaterialOrigin": [
+    "PurchaseOrderItem_Type"
+  ],
+  "BR_MaterialUsage": [
+    "PurchaseOrderItem_Type"
+  ],
+  "BR_NCM": [
+    "PurchaseOrderItem_Type"
+  ],
+  "BaseUnit": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "Batch": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "BatchBySupplier": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "BillOfMaterialItemNumber": [
+    "POSubcontractingComponent_Type"
+  ],
+  "BillingPriceSource": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "BudgetPeriod": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "Building": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "BusinessArea": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "BusinessProcess": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "CareOfName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "CashDiscount1Days": [
+    "PurchaseOrder_Type"
+  ],
+  "CashDiscount1Percent": [
+    "PurchaseOrder_Type"
+  ],
+  "CashDiscount2Days": [
+    "PurchaseOrder_Type"
+  ],
+  "CashDiscount2Percent": [
+    "PurchaseOrder_Type"
+  ],
+  "ChangeNumber": [
+    "POSubcontractingComponent_Type"
+  ],
+  "ChartOfAccounts": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "CityName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "CndnIsRelevantForIntcoBilling": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "CndnIsRelevantForInvoiceList": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "CndnIsRelevantForLimitValue": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "CndnRoundingOffDiffAmount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "CommitmentItemShortID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "CommodityCode": [
+    "PurchaseOrderItem_Type"
+  ],
+  "CompanyCode": [
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "CompanyPostalCode": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "ComponentScrapInPercent": [
+    "POSubcontractingComponent_Type"
+  ],
+  "ConditionAcctAssgmtRelevance": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionAdjustedQuantity": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionAlternativeCurrency": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionAmount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionAmountInLocalCrcy": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionAmountLimitExceeded": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionApplication": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionBaseAmount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionBaseValue": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionBaseValueIntlUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionBaseValueUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionBasisLimitExceeded": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionByteSequence": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionCalculationType": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionCategory": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionClass": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionControl": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionCurrency": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionInactiveReason": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionIsDeletable": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionIsForConfiguration": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionIsForStatistics": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionIsManuallyChanged": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionMatrixMaintRelevance": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionOrigin": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionQuantity": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionQuantityUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionRateAmount": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionRateRatio": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionRateRatioUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionRateValueIntlUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionRateValueUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionRecord": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionScaleBasisCurrency": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionScaleBasisUnit": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionScaleBasisValue": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionSequentialNumber": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionToBaseQtyDnmntr": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionToBaseQtyNmrtr": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionType": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConditionTypeName": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConfigblParametersAndFormulas": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "ConsumptionPosting": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "ConsumptionTaxCtrlCode": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ControllingArea": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "CorrespncExternalReference": [
+    "PurchaseOrder_Type"
+  ],
+  "CorrespncInternalReference": [
+    "PurchaseOrder_Type"
+  ],
+  "CorrespondenceLanguage": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "CostCenter": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "CostCtrActivityType": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "CostObject": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "Country": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "CreatedByUser": [
+    "PurchaseOrderPartner_Type",
+    "PurchaseOrder_Type"
+  ],
+  "CreationDate": [
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderPartner_Type",
+    "PurchaseOrder_Type"
+  ],
+  "CrossPlantConfigurableProduct": [
+    "PurchaseOrderItem_Type"
+  ],
+  "CumulatedConditionBasisValue": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "Currency": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "Customer": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "CustomerRebateRecipient": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "DebitCreditCode": [
+    "POSubcontractingComponent_Type"
+  ],
+  "DefaultPartner": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "DelivDateCategory": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "DeliveryAddressID": [
+    "PurOrderItemDeliveryAddress_Type"
+  ],
+  "DeliveryDocumentType": [
+    "PurchaseOrderItem_Type"
+  ],
+  "DeliveryServiceNumber": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "DeliveryServiceTypeCode": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "DiscountInKindEligibility": [
+    "PurchaseOrderItem_Type"
+  ],
+  "DistrictName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "DiversionStatus": [
+    "PurchaseOrderItem_Type"
+  ],
+  "DocumentCurrency": [
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "DownPaymentAmount": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "DownPaymentDueDate": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "DownPaymentPercentageOfTotAmt": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "DownPaymentType": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "EarmarkedFundsDocument": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "EarmarkedFundsDocumentItem": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "EffectiveAmount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "EmailAddress": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "EmploymentInternalID": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "EntryUnit": [
+    "POSubcontractingComponent_Type"
+  ],
+  "EvaldRcptSettlmtIsAllowed": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ExchangeRate": [
+    "PurchaseOrder_Type"
+  ],
+  "ExchangeRateIsFixed": [
+    "PurchaseOrder_Type"
+  ],
+  "ExpectedOverallLimitAmount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "FactorForConditionBasisValue": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "FixedAsset": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "Floor": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "FormOfAddress": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "FormulaKey": [
+    "POSubcontractingComponent_Type"
+  ],
+  "FreightSupplier": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "FunctionalArea": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "Fund": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "FundsCenter": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "GLAccount": [
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "GoodsIssueDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "GoodsIssueTime": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "GoodsReceiptDurationInDays": [
+    "PurchaseOrderItem_Type"
+  ],
+  "GoodsReceiptIsExpected": [
+    "PurchaseOrderItem_Type"
+  ],
+  "GoodsReceiptIsNonValuated": [
+    "PurchaseOrderItem_Type"
+  ],
+  "GoodsReceiptLatestCreationDate": [
+    "PurchaseOrderItem_Type"
+  ],
+  "GoodsRecipientName": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "GrantID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "GrossAmount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "HouseNumber": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "HouseNumberSupplementText": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "IncotermsClassification": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "IncotermsLocation1": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "IncotermsLocation2": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "IncotermsTransferLocation": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "IncotermsVersion": [
+    "PurchaseOrder_Type"
+  ],
+  "InternationalArticleNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "IntrastatServiceCode": [
+    "PurchaseOrderItem_Type"
+  ],
+  "InventorySpecialStockType": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "InventorySpecialStockValnType": [
+    "POSubcontractingComponent_Type"
+  ],
+  "InvoiceIsExpected": [
+    "PurchaseOrderItem_Type"
+  ],
+  "InvoiceIsGoodsReceiptBased": [
+    "PurchaseOrderItem_Type"
+  ],
+  "InvoicingParty": [
+    "PurchaseOrder_Type"
+  ],
+  "InvoicingPlan": [
+    "POInvoicingPlanItem_Type",
+    "PurchaseOrderInvoicingPlan_Type"
+  ],
+  "InvoicingPlanAmount": [
+    "POInvoicingPlanItem_Type"
+  ],
+  "InvoicingPlanEndDate": [
+    "PurchaseOrderInvoicingPlan_Type"
+  ],
+  "InvoicingPlanInvoicingDate": [
+    "POInvoicingPlanItem_Type"
+  ],
+  "InvoicingPlanItem": [
+    "POInvoicingPlanItem_Type"
+  ],
+  "InvoicingPlanNextInvcDateRule": [
+    "PurchaseOrderInvoicingPlan_Type"
+  ],
+  "InvoicingPlanSettlementFromDte": [
+    "POInvoicingPlanItem_Type"
+  ],
+  "InvoicingPlanSettlementToDte": [
+    "POInvoicingPlanItem_Type"
+  ],
+  "InvoicingPlanStartDate": [
+    "PurchaseOrderInvoicingPlan_Type"
+  ],
+  "InvoicingPlanType": [
+    "PurchaseOrderInvoicingPlan_Type"
+  ],
+  "IsAcctLineFinal": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "IsBulkMaterialComponent": [
+    "POSubcontractingComponent_Type"
+  ],
+  "IsCompletelyDelivered": [
+    "PurchaseOrderItem_Type"
+  ],
+  "IsDeleted": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "IsFinallyInvoiced": [
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "IsGroupCondition": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "IsIntrastatReportingExcluded": [
+    "PurchaseOrder_Type"
+  ],
+  "IsIntrastatReportingRelevant": [
+    "PurchaseOrder_Type"
+  ],
+  "IsMaterialProvision": [
+    "POSubcontractingComponent_Type"
+  ],
+  "IsNetScrap": [
+    "POSubcontractingComponent_Type"
+  ],
+  "IsOrderAcknRqd": [
+    "PurchaseOrderItem_Type"
+  ],
+  "IsRelevantForAccrual": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "IsReturnsItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "IsStatisticalItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "IssuingStorageLocation": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemGrossWeight": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemHasValueAddedService": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemIsRejectedBySupplier": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemNetWeight": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemNumberIntervalForSubItems": [
+    "PurchaseOrder_Type"
+  ],
+  "ItemVolume": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemVolumeUnit": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ItemWeightUnit": [
+    "PurchaseOrderItem_Type"
+  ],
+  "JointVentureRecoveryCode": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "Language": [
+    "PurchaseOrderItemNote_Type",
+    "PurchaseOrderNote_Type",
+    "PurchaseOrder_Type"
+  ],
+  "LastChangeDateTime": [
+    "PurchaseOrder_Type"
+  ],
+  "LatestRequirementDate": [
+    "POSubcontractingComponent_Type"
+  ],
+  "LeadTimeOffset": [
+    "POSubcontractingComponent_Type"
+  ],
+  "LoadingDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "LoadingTime": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ManualDeliveryAddressID": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ManualSupplierAddressID": [
+    "PurchaseOrder_Type"
+  ],
+  "Manufacturer": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ManufacturerMaterial": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ManufacturerPartNmbr": [
+    "PurchaseOrderItem_Type"
+  ],
+  "MasterFixedAsset": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "Material": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "MaterialCompIsVariableSized": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MaterialComponentIsPhantomItem": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MaterialFreightGroup": [
+    "PurchaseOrderItem_Type"
+  ],
+  "MaterialGroup": [
+    "PurchaseOrderItem_Type"
+  ],
+  "MaterialProvisionType": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MaterialQtyToBaseQtyDnmntr": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MaterialQtyToBaseQtyNmrtr": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MaterialRevisionLevel": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MaterialType": [
+    "PurchaseOrderItem_Type"
+  ],
+  "MatlCompFreeDefinedAttribute": [
+    "POSubcontractingComponent_Type"
+  ],
+  "MultipleAcctAssgmtDistrPercent": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "MultipleAcctAssgmtDistribution": [
+    "PurchaseOrderItem_Type"
+  ],
+  "NetAmount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "NetPaymentDays": [
+    "PurchaseOrder_Type"
+  ],
+  "NetPriceAmount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "NetPriceQuantity": [
+    "PurchaseOrderItem_Type"
+  ],
+  "NetworkActivity": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "NetworkActivityInternalID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "NonDeductibleInputTaxAmount": [
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "OpenPurchaseOrderQuantity": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "OperationScrapInPercent": [
+    "POSubcontractingComponent_Type"
+  ],
+  "OrdPriceUnitToOrderUnitDnmntr": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OrderID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "OrderIntBillOfOperationsItem": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "OrderInternalID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "OrderItemQtyToBaseQtyDnmntr": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OrderItemQtyToBaseQtyNmrtr": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OrderLevelValue": [
+    "POSubcontractingComponent_Type"
+  ],
+  "OrderPathValue": [
+    "POSubcontractingComponent_Type"
+  ],
+  "OrderPriceUnit": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OrderPriceUnitToOrderUnitNmrtr": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OrderQuantity": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OrderQuantityUnit": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "OrganizationName1": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "OrganizationName2": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "OrganizationName3": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "OrganizationName4": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "OverallLimitAmount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "OverdelivTolrtdLmtRatioInPct": [
+    "PurchaseOrderItem_Type"
+  ],
+  "POBox": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "POBoxDeviatingCityName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "POBoxDeviatingCountry": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "POBoxDeviatingRegion": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "POBoxIsWithoutNumber": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "POBoxLobbyName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "POBoxPostalCode": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "PartialDeliveryIsAllowed": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PartialInvoiceDistribution": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PartnerAccountNumber": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "PartnerCounter": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "PartnerFunction": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "PaymentTerms": [
+    "PurchaseOrder_Type"
+  ],
+  "PerformancePeriodEndDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "PerformancePeriodStartDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "PeriodFactorForCndnBasisValue": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PersonWorkAgreement": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "PlainLongText": [
+    "PurchaseOrderItemNote_Type",
+    "PurchaseOrderNote_Type"
+  ],
+  "PlannedDeliveryDurationInDays": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Plant": [
+    "POInvoicingPlanItem_Type",
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderPartner_Type"
+  ],
+  "PlndOrderReplnmtElmntType": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PostalCode": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "PrcgProcedureCounterForHeader": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PrfrdCommMediumType": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "PriceConditionDeterminationDte": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PriceDetnExchangeRate": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PriceIsToBePrinted": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PricingDateControl": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PricingDocument": [
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PricingDocumentItem": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PricingProcedure": [
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PricingProcedureCounter": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PricingProcedureStep": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PricingScaleBasis": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PricingScaleType": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "PriorSupplier": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductAvailabilityDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ProductAvailabilityTime": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ProductCharacteristic1": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductCharacteristic2": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductCharacteristic3": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductCollection": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductPurchasePointsQty": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductPurchasePointsQtyUnit": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductSeason": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductSeasonYear": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductTheme": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductTypeCode": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ProductionSupplyArea": [
+    "POSubcontractingComponent_Type"
+  ],
+  "ProfitCenter": [
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "ProjectNetwork": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "ProjectNetworkInternalID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "PurContractForOverallLimit": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurContractItemForOverallLimit": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchaseContract": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PurchaseContractItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchaseOrder": [
+    "POInvoicingPlanItem_Type",
+    "POSubcontractingComponent_Type",
+    "PurOrderItemDeliveryAddress_Type",
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrderItemNote_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderNote_Type",
+    "PurchaseOrderPartner_Type",
+    "PurchaseOrderScheduleLine_Type",
+    "PurchaseOrderSupplierAddress_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PurchaseOrderCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchaseOrderDate": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchaseOrderDeletionCode": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchaseOrderItem": [
+    "POInvoicingPlanItem_Type",
+    "POSubcontractingComponent_Type",
+    "PurOrderItemDeliveryAddress_Type",
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrderItemNote_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "PurchaseOrderItemCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchaseOrderItemText": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchaseOrderItemUniqueID": [
+    "PurchaseOrderItemNote_Type"
+  ],
+  "PurchaseOrderQuantityUnit": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "PurchaseOrderReferenceType": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchaseOrderSubtype": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchaseOrderType": [
+    "POInvoicingPlanItem_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PurchaseRequisition": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "PurchaseRequisitionItem": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "PurchasingCompletenessStatus": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchasingDocumentDeletionCode": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchasingDocumentOrigin": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchasingDocumentPartnerType": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "PurchasingDocumentProcessCode": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchasingGroup": [
+    "POInvoicingPlanItem_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PurchasingInfoRecord": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchasingInfoRecordUpdateCode": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchasingItemIsFreeOfCharge": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchasingOrderReason": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchasingOrganization": [
+    "POInvoicingPlanItem_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrderPartner_Type",
+    "PurchaseOrder_Type"
+  ],
+  "PurchasingParentItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurchasingProcessingStatus": [
+    "PurchaseOrder_Type"
+  ],
+  "PurchasingReleaseStrategy": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgAggrgdProdCmplncSuplrSts": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgAggrgdProdMarketabilitySts": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgAggrgdSftyDataSheetStatus": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgConfigurableItemNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgDocAggrgdSubitemCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgDocNetAmount": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "PurgDocOrderAcknNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgDocPriceDate": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgDocSubitemCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgExternalSortNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgItemIsBlockedForDelivery": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgProdCmplncDngrsGoodsStatus": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgProdCmplncSupplierStatus": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgProdCmplncTotDngrsGoodsSts": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgProductMarketabilityStatus": [
+    "PurchaseOrderItem_Type"
+  ],
+  "PurgReasonForDocCancellation": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgReleaseSequenceStatus": [
+    "PurchaseOrder_Type"
+  ],
+  "PurgSafetyDataSheetStatus": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Quantity": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "QuantityDistributionKey": [
+    "POSubcontractingComponent_Type"
+  ],
+  "QuantityInEntryUnit": [
+    "POSubcontractingComponent_Type"
+  ],
+  "QuantityIsFixed": [
+    "POSubcontractingComponent_Type"
+  ],
+  "QuotationSubmissionDate": [
+    "PurchaseOrder_Type"
+  ],
+  "RecordType": [
+    "POSubcontractingComponent_Type"
+  ],
+  "ReferenceDeliveryAddressID": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ReferenceDocumentItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ReferenceDocumentNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Region": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "RegionalStructureCheckStatus": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "ReleaseCode": [
+    "PurchaseOrder_Type"
+  ],
+  "ReleaseIsNotCompleted": [
+    "PurchaseOrder_Type"
+  ],
+  "RequiredQuantity": [
+    "POSubcontractingComponent_Type"
+  ],
+  "RequirementDate": [
+    "POSubcontractingComponent_Type"
+  ],
+  "RequirementTime": [
+    "POSubcontractingComponent_Type"
+  ],
+  "RequirementTracking": [
+    "PurchaseOrderItem_Type"
+  ],
+  "RequisitionerName": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Reservation": [
+    "POSubcontractingComponent_Type"
+  ],
+  "ReservationIsFinallyIssued": [
+    "POSubcontractingComponent_Type"
+  ],
+  "ReservationItem": [
+    "POSubcontractingComponent_Type"
+  ],
+  "RetailPromotion": [
+    "PurchaseOrderItem_Type"
+  ],
+  "RoomNumber": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "RouteSchedule": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "SAP__Messages": [
+    "POInvoicingPlanItem_Type",
+    "POSubcontractingComponent_Type",
+    "PurOrderItemDeliveryAddress_Type",
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderInvoicingPlan_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderScheduleLine_Type",
+    "PurchaseOrderSupplierAddress_Type",
+    "PurchaseOrder_Type"
+  ],
+  "SalesOrder": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "SalesOrderItem": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "SalesOrderScheduleLine": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "SchedLineStscDeliveryDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ScheduleLine": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ScheduleLineDeliveryDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ScheduleLineDeliveryTime": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ScheduleLineOrderDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "ScheduleLineOrderQuantity": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "SeasonCompletenessStatus": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ServiceDocument": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "ServiceDocumentItem": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "ServiceDocumentType": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "ServicePackage": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ServicePerformer": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SettlementReferenceDate": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "ShippingGroupNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ShippingGroupRule": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ShippingInstruction": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Size1": [
+    "POSubcontractingComponent_Type"
+  ],
+  "Size2": [
+    "POSubcontractingComponent_Type"
+  ],
+  "Size3": [
+    "POSubcontractingComponent_Type"
+  ],
+  "StockSegment": [
+    "PurchaseOrderItem_Type"
+  ],
+  "StockType": [
+    "PurchaseOrderItem_Type"
+  ],
+  "StorageLocation": [
+    "POSubcontractingComponent_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "StreetName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "StreetPrefixName1": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "StreetPrefixName2": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "StreetSuffixName1": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "StreetSuffixName2": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "StructureCondition": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "Subcontractor": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Subtotal1Amount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Subtotal2Amount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Subtotal3Amount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Subtotal4Amount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Subtotal5Amount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "Subtotal6Amount": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SuperordinateDocument": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "SuperordinateDocumentItem": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "Supplier": [
+    "PurchaseOrderPartner_Type",
+    "PurchaseOrder_Type"
+  ],
+  "SupplierAddressID": [
+    "PurchaseOrderSupplierAddress_Type",
+    "PurchaseOrder_Type"
+  ],
+  "SupplierConfirmationControlKey": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SupplierContact": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "SupplierHierarchyCategory": [
+    "PurchaseOrderPartner_Type"
+  ],
+  "SupplierIsSubcontractor": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SupplierMaterialNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SupplierPhoneNumber": [
+    "PurchaseOrder_Type"
+  ],
+  "SupplierQuotation": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SupplierQuotationExternalID": [
+    "PurchaseOrder_Type"
+  ],
+  "SupplierQuotationItem": [
+    "PurchaseOrderItem_Type"
+  ],
+  "SupplierRespSalesPersonName": [
+    "PurchaseOrder_Type"
+  ],
+  "SupplierSubrange": [
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderPartner_Type"
+  ],
+  "SupplyingPlant": [
+    "PurchaseOrder_Type"
+  ],
+  "SupplyingSupplier": [
+    "PurchaseOrder_Type"
+  ],
+  "TaxCode": [
+    "PurOrderItemPricingElement_Type",
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type"
+  ],
+  "TaxCodeName": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "TaxCountry": [
+    "PurchaseOrderItem_Type"
+  ],
+  "TaxDeterminationDate": [
+    "PurchaseOrderItem_Type"
+  ],
+  "TaxJurisdiction": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderAccountAssignment_Type",
+    "PurchaseOrderItem_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "TaxJurisdictionLevel": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "TaxReturnCountry": [
+    "PurchaseOrder_Type"
+  ],
+  "TextObjectType": [
+    "PurchaseOrderItemNote_Type",
+    "PurchaseOrderNote_Type"
+  ],
+  "TransactionCurrency": [
+    "POInvoicingPlanItem_Type",
+    "PurOrderItemPricingElement_Type"
+  ],
+  "TransportZone": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "TransportationPlanningDate": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "TransportationPlanningTime": [
+    "PurchaseOrderScheduleLine_Type"
+  ],
+  "UnderdelivTolrtdLmtRatioInPct": [
+    "PurchaseOrderItem_Type"
+  ],
+  "UnitOfMeasureForSize1To3": [
+    "POSubcontractingComponent_Type"
+  ],
+  "UnlimitedOverdeliveryIsAllowed": [
+    "PurchaseOrderItem_Type"
+  ],
+  "UnloadingPointName": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "VATRegistrationCountry": [
+    "PurchaseOrder_Type"
+  ],
+  "ValAddedSrvcParentItmNumber": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ValidityDate": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "ValidityEndDate": [
+    "PurchaseOrder_Type"
+  ],
+  "ValidityStartDate": [
+    "PurchaseOrder_Type"
+  ],
+  "ValuationCategory": [
+    "PurchaseOrderItem_Type"
+  ],
+  "ValuationType": [
+    "PurchaseOrderItem_Type"
+  ],
+  "VariableSizeComponentQuantity": [
+    "POSubcontractingComponent_Type"
+  ],
+  "VariableSizeComponentUnit": [
+    "POSubcontractingComponent_Type"
+  ],
+  "VariableSizeItemQuantity": [
+    "POSubcontractingComponent_Type"
+  ],
+  "VariableSizeItemUnit": [
+    "POSubcontractingComponent_Type"
+  ],
+  "VariantCondition": [
+    "PurOrderItemPricingElement_Type"
+  ],
+  "VillageName": [
+    "PurOrderItemDeliveryAddress_Type",
+    "PurchaseOrderSupplierAddress_Type"
+  ],
+  "WBSElementExternalID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "WBSElementInternalID": [
+    "PurchaseOrderAccountAssignment_Type"
+  ],
+  "WithdrawnQuantity": [
+    "POSubcontractingComponent_Type"
+  ],
+  "WithholdingTaxCode": [
+    "PurOrderItemPricingElement_Type"
+  ]
+}

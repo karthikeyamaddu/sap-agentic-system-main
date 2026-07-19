@@ -1,0 +1,22 @@
+{
+  "@odata.context": "$metadata#PurchaseOrderItemNote",
+  "@odata.metadataEtag": "W/\"20260701061633\"",
+  "value": [
+    {
+      "PurchaseOrder": "4500000530",
+      "PurchaseOrderItem": "10",
+      "TextObjectType": "F02",
+      "Language": "EN",
+      "PlainLongText": "ARTWORK 8017 ",
+      "PurchaseOrderItemUniqueID": "450000053000010"
+    },
+    {
+      "PurchaseOrder": "4500000635",
+      "PurchaseOrderItem": "10",
+      "TextObjectType": "F01",
+      "Language": "EN",
+      "PlainLongText": "This is the item text information. ",
+      "PurchaseOrderItemUniqueID": "450000063500010"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "POSubcontractingComponent_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrder_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderAccountAssignment_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderInvoicingPlan_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "POInvoicingPlanItem_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderItem_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderItemNote_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderNote_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderPartner_Type": {
+    "get": false,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderScheduleLine_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurchaseOrderSupplierAddress_Type": {
+    "get": false,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurOrderItemDeliveryAddress_Type": {
+    "get": false,
+    "post": true,
+    "patch": true,
+    "delete": true
+  },
+  "PurOrderItemPricingElement_Type": {
+    "get": true,
+    "post": true,
+    "patch": true,
+    "delete": true
+  }
+}

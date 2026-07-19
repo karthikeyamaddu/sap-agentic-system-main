@@ -1,0 +1,6 @@
+Service: sales
+Entity sets: 6
+Entity types: 6
+Fields: 231
+Actions: 0
+Functions: 0

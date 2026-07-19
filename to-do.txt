@@ -1,0 +1,3 @@
+first see changes about memory agent
+then test all the gemini api keys, groq api keys and open router
+then implement api key manager, model manager, provider manager

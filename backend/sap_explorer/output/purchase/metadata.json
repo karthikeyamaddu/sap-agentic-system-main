@@ -1,0 +1,6871 @@
+{
+  "entity_types": [
+    {
+      "name": "PurchaseOrderSupplierAddress_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "SupplierAddressID",
+        "PurchaseOrder"
+      ],
+      "properties": [
+        {
+          "name": "SupplierAddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressPersonID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressRepresentationCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CorrespondenceLanguage",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PrfrdCommMediumType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddresseeFullName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "80",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName3",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName4",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressSearchTerm1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressSearchTerm2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CityName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DistrictName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VillageName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PostalCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CompanyPostalCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "60",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetPrefixName1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetPrefixName2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetSuffixName1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetSuffixName2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "HouseNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "HouseNumberSupplementText",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Building",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Floor",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RoomNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Country",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Region",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FormOfAddress",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxJurisdiction",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "15",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TransportZone",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBox",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxIsWithoutNumber",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxPostalCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxLobbyName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxDeviatingCityName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxDeviatingRegion",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxDeviatingCountry",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CareOfName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DeliveryServiceTypeCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DeliveryServiceNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressTimeZone",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EmailAddress",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "241",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RegionalStructureCheckStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrderTP",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": "_SupplierAddress",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderItemNote_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "TextObjectType",
+        "Language"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TextObjectType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Language",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PlainLongText",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItemUniqueID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "15",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderItemNote",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderPartner_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PartnerFunction"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PartnerFunction",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierSubrange",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Plant",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingOrganization",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PartnerCounter",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CreatedByUser",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CreationDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingDocumentPartnerType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Supplier",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierHierarchyCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierContact",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PersonWorkAgreement",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EmploymentInternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DefaultPartner",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrderTP",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderPartner",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderInvoicingPlan_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "InvoicingPlan"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlan",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanStartDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanEndDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanNextInvcDateRule",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingOrganization",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingGroup",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Plant",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_POInvoicingPlanItem",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.POInvoicingPlanItem_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderInvoicingPlan",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderInvoicingPlan",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderScheduleLine_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "ScheduleLine"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ScheduleLine",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ScheduleLineDeliveryDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SchedLineStscDeliveryDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PerformancePeriodStartDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PerformancePeriodEndDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ScheduleLineDeliveryTime",
+          "type_name": "Edm.TimeOfDay",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Batch",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BatchBySupplier",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "15",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ScheduleLineOrderQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OpenPurchaseOrderQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "14",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderQuantityUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Currency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseRequisition",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseRequisitionItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DelivDateCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ScheduleLineOrderDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductAvailabilityDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "LoadingDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "LoadingTime",
+          "type_name": "Edm.TimeOfDay",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TransportationPlanningDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TransportationPlanningTime",
+          "type_name": "Edm.TimeOfDay",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsIssueDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsIssueTime",
+          "type_name": "Edm.TimeOfDay",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RouteSchedule",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductAvailabilityTime",
+          "type_name": "Edm.TimeOfDay",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderScheduleLineTP",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            }
+          ]
+        },
+        {
+          "name": "_SubcontractingComponent",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.POSubcontractingComponent_Type)",
+          "nullable": true,
+          "partner": "_ScheduleLine",
+          "referential_constraints": []
+        }
+      ]
+    },
+    {
+      "name": "POSubcontractingComponent_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "ScheduleLine",
+        "ReservationItem",
+        "RecordType"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ScheduleLine",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReservationItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RecordType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Material",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsMaterialProvision",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialProvisionType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialQtyToBaseQtyNmrtr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialQtyToBaseQtyDnmntr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialRevisionLevel",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialCompIsVariableSized",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialComponentIsPhantomItem",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Reservation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RequiredQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RequirementDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RequirementTime",
+          "type_name": "Edm.TimeOfDay",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReservationIsFinallyIssued",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BaseUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "QuantityInEntryUnit",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EntryUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VariableSizeItemQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VariableSizeItemUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VariableSizeComponentUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VariableSizeComponentQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "UnitOfMeasureForSize1To3",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Size1",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Size2",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Size3",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Plant",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "LatestRequirementDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderLevelValue",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderPathValue",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BillOfMaterialItemNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MatlCompFreeDefinedAttribute",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BOMItemCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsBulkMaterialComponent",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AccountAssignmentCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InventorySpecialStockType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConsumptionPosting",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InventorySpecialStockValnType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DebitCreditCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "WithdrawnQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "QuantityIsFixed",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ComponentScrapInPercent",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "2",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OperationScrapInPercent",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "2",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsNetScrap",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "LeadTimeOffset",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "QuantityDistributionKey",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FormulaKey",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StorageLocation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductionSupplyArea",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Batch",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BOMItemDescription",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BOMItemText2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ChangeNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": []
+        },
+        {
+          "name": "_ScheduleLine",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderScheduleLine_Type",
+          "nullable": false,
+          "partner": "_SubcontractingComponent",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            },
+            {
+              "property_name": "ScheduleLine",
+              "referenced_property": "ScheduleLine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurOrderItemPricingElement_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "PricingDocument",
+        "PricingDocumentItem",
+        "PricingProcedureStep",
+        "PricingProcedureCounter"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingDocument",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingDocumentItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingProcedureStep",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingProcedureCounter",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionApplication",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PriceConditionDeterminationDte",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionCalculationType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionBaseAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "24",
+          "scale": "9",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionBaseValue",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "24",
+          "scale": "9",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionRateAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "24",
+          "scale": "9",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionRateRatio",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "24",
+          "scale": "9",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionRateRatioUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PriceDetnExchangeRate",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "9",
+          "scale": "5",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionQuantityUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionToBaseQtyNmrtr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "10",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionToBaseQtyDnmntr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "10",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionIsForStatistics",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingScaleType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsRelevantForAccrual",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CndnIsRelevantForInvoiceList",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionOrigin",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsGroupCondition",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AccessNumberOfAccessSequence",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionRecord",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionSequentialNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AccountKeyForGLAccount",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GLAccount",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AcctKeyForAccrualsGLAccount",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AccrualsGLAccount",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "WithholdingTaxCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FreightSupplier",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CndnRoundingOffDiffAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "15",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TransactionCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionControl",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionInactiveReason",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionClass",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PrcgProcedureCounterForHeader",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FactorForConditionBasisValue",
+          "type_name": "Edm.Double",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StructureCondition",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PeriodFactorForCndnBasisValue",
+          "type_name": "Edm.Double",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingScaleBasis",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionScaleBasisValue",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "24",
+          "scale": "9",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionScaleBasisUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionScaleBasisCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionAlternativeCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionAmountInLocalCrcy",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "15",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CndnIsRelevantForIntcoBilling",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionIsManuallyChanged",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BillingPriceSource",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxJurisdictionLevel",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionByteSequence",
+          "type_name": "Edm.Binary",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CndnIsRelevantForLimitValue",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionBasisLimitExceeded",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionAmountLimitExceeded",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CumulatedConditionBasisValue",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "24",
+          "scale": "9",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CustomerRebateRecipient",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionIsForConfiguration",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VariantCondition",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "26",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionAcctAssgmtRelevance",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionMatrixMaintRelevance",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConfigblParametersAndFormulas",
+          "type_name": "Edm.Guid",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionAdjustedQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "31",
+          "scale": "14",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionTypeName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "30",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionBaseValueIntlUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionBaseValueUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionRateValueIntlUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionRateValueUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxCodeName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "50",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConditionIsDeletable",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingProcedure",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SuperordinateDocument",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "32",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SuperordinateDocumentItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "70",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": "_PurOrdPricingElement",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderNote_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "TextObjectType",
+        "Language"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TextObjectType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Language",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PlainLongText",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderNote",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderAccountAssignment_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "AccountAssignmentNumber"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AccountAssignmentNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CostCenter",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MasterFixedAsset",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProjectNetwork",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NetworkActivity",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderQuantityUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Quantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MultipleAcctAssgmtDistrPercent",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": "1",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DocumentCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgDocNetAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsDeleted",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GLAccount",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BusinessArea",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SalesOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SalesOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SalesOrderScheduleLine",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FixedAsset",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "UnloadingPointName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "25",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ControllingArea",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CostObject",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProfitCenter",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "WBSElementInternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "WBSElementExternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "24",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProjectNetworkInternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CommitmentItemShortID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "14",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FundsCenter",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "16",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Fund",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FunctionalArea",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "16",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsRecipientName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsFinallyInvoiced",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NetworkActivityInternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PartnerAccountNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "JointVentureRecoveryCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SettlementReferenceDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderInternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderIntBillOfOperationsItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxJurisdiction",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "15",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NonDeductibleInputTaxAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CostCtrActivityType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BusinessProcess",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GrantID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BudgetPeriod",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EarmarkedFundsDocument",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EarmarkedFundsDocumentItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ValidityDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ChartOfAccounts",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ServiceDocumentType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ServiceDocument",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ServiceDocumentItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CreationDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsAcctLineFinal",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AcctLineFinalReason",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CompanyCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": "_PurOrdAccountAssignment",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurOrderItemDeliveryAddress_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "DeliveryAddressID"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DeliveryAddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressPersonID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressRepresentationCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CorrespondenceLanguage",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PrfrdCommMediumType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddresseeFullName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "80",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName3",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrganizationName4",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressSearchTerm1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressSearchTerm2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CityName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DistrictName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VillageName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PostalCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CompanyPostalCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "60",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetPrefixName1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetPrefixName2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetSuffixName1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StreetSuffixName2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "HouseNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "HouseNumberSupplementText",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Building",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Floor",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RoomNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Country",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Region",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "FormOfAddress",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxJurisdiction",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "15",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TransportZone",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBox",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxIsWithoutNumber",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxPostalCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxLobbyName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxDeviatingCityName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxDeviatingRegion",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "POBoxDeviatingCountry",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CareOfName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DeliveryServiceTypeCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DeliveryServiceNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AddressTimeZone",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EmailAddress",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "241",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RegionalStructureCheckStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": "_DeliveryAddress",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrder_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderSubtype",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingDocumentOrigin",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingDocumentProcessCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CreatedByUser",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CreationDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "LastChangeDateTime",
+          "type_name": "Edm.DateTimeOffset",
+          "nullable": true,
+          "max_length": null,
+          "precision": "7",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ValidityStartDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ValidityEndDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Language",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderDeletionCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReleaseIsNotCompleted",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingCompletenessStatus",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingProcessingStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgReleaseSequenceStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReleaseCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingReleaseStrategy",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgReasonForDocCancellation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CompanyCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingOrganization",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingGroup",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Supplier",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ManualSupplierAddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierAddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierRespSalesPersonName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "30",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierPhoneNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "16",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplyingSupplier",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplyingPlant",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingParty",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Customer",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseContract",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierQuotationExternalID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "QuotationSubmissionDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemNumberIntervalForSubItems",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PaymentTerms",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CashDiscount1Days",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CashDiscount2Days",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NetPaymentDays",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CashDiscount1Percent",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CashDiscount2Percent",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentPercentageOfTotAmt",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "2",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "11",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentDueDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsClassification",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsTransferLocation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "28",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsVersion",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsLocation1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "70",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsLocation2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "70",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsIntrastatReportingRelevant",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsIntrastatReportingExcluded",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CorrespncExternalReference",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CorrespncInternalReference",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingDocument",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingProcedure",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DocumentCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ExchangeRate",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "9",
+          "scale": "5",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ExchangeRateIsFixed",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxReturnCountry",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "VATRegistrationCountry",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgAggrgdProdCmplncSuplrSts",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgAggrgdProdMarketabilitySts",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgAggrgdSftyDataSheetStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgProdCmplncTotDngrsGoodsSts",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrder",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurchaseOrderNote",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderNote_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrder",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurchaseOrderPartner",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderPartner_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderTP",
+          "referential_constraints": []
+        },
+        {
+          "name": "_SupplierAddress",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderSupplierAddress_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderTP",
+          "referential_constraints": []
+        }
+      ]
+    },
+    {
+      "name": "POInvoicingPlanItem_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem",
+        "InvoicingPlanItem",
+        "InvoicingPlan"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlan",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanSettlementFromDte",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanSettlementToDte",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanInvoicingDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoicingPlanAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "15",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TransactionCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingOrganization",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingGroup",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Plant",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderInvoicingPlan",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderInvoicingPlan_Type",
+          "nullable": false,
+          "partner": "_POInvoicingPlanItem",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            },
+            {
+              "property_name": "PurchaseOrderItem",
+              "referenced_property": "PurchaseOrderItem"
+            },
+            {
+              "property_name": "InvoicingPlan",
+              "referenced_property": "InvoicingPlan"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderItem",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+          "nullable": false,
+          "partner": null,
+          "referential_constraints": []
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderItem_Type",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "keys": [
+        "PurchaseOrder",
+        "PurchaseOrderItem"
+      ],
+      "properties": [
+        {
+          "name": "PurchaseOrder",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DocumentCurrency",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingDocumentDeletionCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialGroup",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "9",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Material",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierMaterialNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "35",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierSubrange",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ManufacturerPartNmbr",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Manufacturer",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ManufacturerMaterial",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItemText",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductTypeCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CompanyCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Plant",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ManualDeliveryAddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReferenceDeliveryAddressID",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Customer",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subcontractor",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierIsSubcontractor",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CrossPlantConfigurableProduct",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ArticleCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PlndOrderReplnmtElmntType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductPurchasePointsQtyUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductPurchasePointsQty",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StorageLocation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderQuantityUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderItemQtyToBaseQtyNmrtr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderItemQtyToBaseQtyDnmntr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NetPriceQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsCompletelyDelivered",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsFinallyInvoiced",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsReceiptIsExpected",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoiceIsExpected",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsOrderAcknRqd",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InvoiceIsGoodsReceiptBased",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseContract",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseContractItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseRequisition",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseRequisitionItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RequirementTracking",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierQuotation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierQuotationItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EvaldRcptSettlmtIsAllowed",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "UnlimitedOverdeliveryIsAllowed",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OverdelivTolrtdLmtRatioInPct",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": "1",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "UnderdelivTolrtdLmtRatioInPct",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": "1",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RequisitionerName",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "12",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PlannedDeliveryDurationInDays",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsReceiptDurationInDays",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "3",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PartialDeliveryIsAllowed",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConsumptionPosting",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ServicePerformer",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ServicePackage",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BaseUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderItemCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProfitCenter",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderPriceUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemVolumeUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemWeightUnit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MultipleAcctAssgmtDistribution",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PartialInvoiceDistribution",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PricingDateControl",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsStatisticalItem",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingParentItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsReceiptLatestCreationDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IsReturnsItem",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingOrderReason",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsClassification",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsTransferLocation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "28",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsLocation1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "70",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IncotermsLocation2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "70",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PriorSupplier",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InternationalArticleNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IntrastatServiceCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "30",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "CommodityCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "30",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "MaterialFreightGroup",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "8",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DiscountInKindEligibility",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgItemIsBlockedForDelivery",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SupplierConfirmationControlKey",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgDocOrderAcknNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "20",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PriceIsToBePrinted",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AccountAssignmentCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingInfoRecord",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NetAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GrossAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "EffectiveAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subtotal1Amount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subtotal2Amount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subtotal3Amount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subtotal4Amount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subtotal5Amount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Subtotal6Amount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderQuantity",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NetPriceAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "11",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemVolume",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemGrossWeight",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemNetWeight",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "3",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrderPriceUnitToOrderUnitNmrtr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OrdPriceUnitToOrderUnitDnmntr",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "GoodsReceiptIsNonValuated",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxJurisdiction",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "15",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxCountry",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "3",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "TaxDeterminationDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ShippingInstruction",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "NonDeductibleInputTaxAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StockType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ValuationType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ValuationCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemIsRejectedBySupplier",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgDocPriceDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingInfoRecordUpdateCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "InventorySpecialStockType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DeliveryDocumentType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "IssuingStorageLocation",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AllocationTable",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "AllocationTableItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "RetailPromotion",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgConfigurableItemNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgDocAggrgdSubitemCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgExternalSortNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "Batch",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchasingItemIsFreeOfCharge",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentPercentageOfTotAmt",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "5",
+          "scale": "2",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "11",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DownPaymentDueDate",
+          "type_name": "Edm.Date",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ExpectedOverallLimitAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "OverallLimitAmount",
+          "type_name": "Edm.Decimal",
+          "nullable": false,
+          "max_length": null,
+          "precision": "13",
+          "scale": "variable",
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurContractForOverallLimit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurContractItemForOverallLimit",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgProdCmplncSupplierStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgProductMarketabilityStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgSafetyDataSheetStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgProdCmplncDngrsGoodsStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BR_MaterialOrigin",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BR_MaterialUsage",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BR_CFOPCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "2",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BR_NCM",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "16",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ConsumptionTaxCtrlCode",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "16",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "BR_IsProducedInHouse",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductSeasonYear",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductSeason",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductCollection",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductTheme",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SeasonCompletenessStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ShippingGroupRule",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "4",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ShippingGroupNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductCharacteristic1",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductCharacteristic2",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ProductCharacteristic3",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "18",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurgDocSubitemCategory",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "DiversionStatus",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReferenceDocumentNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "10",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ReferenceDocumentItem",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "6",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "PurchaseOrderReferenceType",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "1",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ItemHasValueAddedService",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "ValAddedSrvcParentItmNumber",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "5",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "StockSegment",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": "40",
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "SAP__Messages",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.SAP__Message)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": [
+        {
+          "name": "_DeliveryAddress",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurOrderItemDeliveryAddress_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurchaseOrder",
+          "type_name": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+          "nullable": false,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": [
+            {
+              "property_name": "PurchaseOrder",
+              "referenced_property": "PurchaseOrder"
+            }
+          ]
+        },
+        {
+          "name": "_PurchaseOrderInvoicingPlan",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderInvoicingPlan_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurchaseOrderItemNote",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItemNote_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurchaseOrderScheduleLineTP",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderScheduleLine_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurOrdAccountAssignment",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderAccountAssignment_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": []
+        },
+        {
+          "name": "_PurOrdPricingElement",
+          "type_name": "Collection(com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurOrderItemPricingElement_Type)",
+          "nullable": true,
+          "partner": "_PurchaseOrderItem",
+          "referential_constraints": []
+        }
+      ]
+    }
+  ],
+  "entity_sets": [
+    {
+      "name": "POSubcontractingComponent",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.POSubcontractingComponent_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        },
+        {
+          "path": "_ScheduleLine",
+          "target": "PurchaseOrderScheduleLine"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrder",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrder_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        },
+        {
+          "path": "_PurchaseOrderNote",
+          "target": "PurchaseOrderNote"
+        },
+        {
+          "path": "_PurchaseOrderPartner",
+          "target": "PurchaseOrderPartner"
+        },
+        {
+          "path": "_SupplierAddress",
+          "target": "PurchaseOrderSupplierAddress"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderAccountAssignment",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderAccountAssignment_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderInvoicingPlan",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderInvoicingPlan_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_POInvoicingPlanItem",
+          "target": "PurchaseOrderInvoicingPlanItem"
+        },
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderInvoicingPlanItem",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.POInvoicingPlanItem_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderInvoicingPlan",
+          "target": "PurchaseOrderInvoicingPlan"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderItem",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItem_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_DeliveryAddress",
+          "target": "PurOrderItemDeliveryAddress"
+        },
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderInvoicingPlan",
+          "target": "PurchaseOrderInvoicingPlan"
+        },
+        {
+          "path": "_PurchaseOrderItemNote",
+          "target": "PurchaseOrderItemNote"
+        },
+        {
+          "path": "_PurchaseOrderScheduleLineTP",
+          "target": "PurchaseOrderScheduleLine"
+        },
+        {
+          "path": "_PurOrdAccountAssignment",
+          "target": "PurchaseOrderAccountAssignment"
+        },
+        {
+          "path": "_PurOrdPricingElement",
+          "target": "PurOrderItemPricingElement"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderItemNote",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderItemNote_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderNote",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderNote_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderPartner",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderPartner_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrderTP",
+          "target": "PurchaseOrder"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderScheduleLine",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderScheduleLine_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        },
+        {
+          "path": "_SubcontractingComponent",
+          "target": "POSubcontractingComponent"
+        }
+      ]
+    },
+    {
+      "name": "PurchaseOrderSupplierAddress",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurchaseOrderSupplierAddress_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrderTP",
+          "target": "PurchaseOrder"
+        }
+      ]
+    },
+    {
+      "name": "PurOrderItemDeliveryAddress",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurOrderItemDeliveryAddress_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        }
+      ]
+    },
+    {
+      "name": "PurOrderItemPricingElement",
+      "entity_type": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001.PurOrderItemPricingElement_Type",
+      "navigation_property_bindings": [
+        {
+          "path": "_PurchaseOrder",
+          "target": "PurchaseOrder"
+        },
+        {
+          "path": "_PurchaseOrderItem",
+          "target": "PurchaseOrderItem"
+        }
+      ]
+    }
+  ],
+  "complex_types": [
+    {
+      "name": "SAP__Message",
+      "namespace": "com.sap.gateway.srvd_a2x.api_purchaseorder_2.v0001",
+      "properties": [
+        {
+          "name": "code",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "message",
+          "type_name": "Edm.String",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "target",
+          "type_name": "Edm.String",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "additionalTargets",
+          "type_name": "Collection(Edm.String)",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "transition",
+          "type_name": "Edm.Boolean",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "numericSeverity",
+          "type_name": "Edm.Byte",
+          "nullable": false,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        },
+        {
+          "name": "longtextUrl",
+          "type_name": "Edm.String",
+          "nullable": true,
+          "max_length": null,
+          "precision": null,
+          "scale": null,
+          "unicode": null,
+          "default_value": null
+        }
+      ],
+      "navigation_properties": []
+    }
+  ],
+  "enum_types": [],
+  "actions": [],
+  "functions": []
+}

@@ -1,0 +1,18 @@
+{
+  "@odata.context": "$metadata#PurchaseOrderNote",
+  "@odata.metadataEtag": "W/\"20260701061633\"",
+  "value": [
+    {
+      "PurchaseOrder": "4500000000",
+      "TextObjectType": "F06",
+      "Language": "EN",
+      "PlainLongText": "This is edited text "
+    },
+    {
+      "PurchaseOrder": "4500000001",
+      "TextObjectType": "F06",
+      "Language": "EN",
+      "PlainLongText": "Here's a comprehensive overview of CDS (Core Data Services) in SAP ABAP in approximately 2000 characters of paragraph format:  Core Data Services (CDS) represent a sophisticated modeling approach in SAP ABAP environments that revolutionize data access and manipulation. At its fundamental level, CDS provides a powerful abstraction layer enabling developers to create semantic, performance-optimized database views with enhanced metadata capabilities. These views go beyond traditional database perspectives by incorporating robust annotation mechanisms, semantic enrichment, and intrinsic performance optimization strategies.  The architectural foundation of CDS revolves around creating declarative, intent-driven data models that seamlessly integrate with SAP's enterprise landscape. Developers can leverage CDS to define complex data selections, implement sophisticated filtering mechanisms, and establish comprehensive data relationships across multiple database entities. These views are not merely static representations but dynamic, intelligent constructs that can incorporate complex business logic, authorization considerations, and domain-specific transformations.  Metadata annotations play a crucial role in CDS view development, allowing developers to embed semantic information, define user interface characteristics, and establish comprehensive data governance frameworks. These annotations extend beyond simple data descriptions, enabling rich, contextual metadata that can drive user experiences, reporting mechanisms, and integration strategies across diverse SAP systems and technologies.  Performance optimization remains a cornerstone of CDS implementation. By leveraging native database capabilities and implementing intelligent query strategies, CDS views can significantly reduce data retrieval complexities and enhance overall system responsiveness. The compilation-time filtering, intelligent join optimization, and native database pushdown mechanisms ensure that data processing occurs at the most efficient layer possible.  Security and authorization represent another critical dimension of CDS views. Built-in mechanisms like `@AccessControl.authorizationCheck` enable fine-grained data access controls, ensuring that users can only interact with data consistent with their organizational roles and permissions. This approach provides a robust, centralized mechanism for implementing comprehensive data access governance across complex enterprise landscapes.  The evolution of CDS continues to reshape data modeling paradigms in enterprise software environments. By providing a declarative, metadata-rich approach to data representation, CDS bridges traditional database views with modern, intelligent data management strategies. Developers can create views that are not just data access mechanisms but comprehensive, semantically rich representations of complex business domains.  Would you like me to elaborate on any specific aspect of CDS or provide more detailed insights into its implementation strategies?"
+    }
+  ]
+}

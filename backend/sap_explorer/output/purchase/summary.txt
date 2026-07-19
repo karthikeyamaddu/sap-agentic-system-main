@@ -1,0 +1,8 @@
+Service: purchase
+Entity sets: 13
+Entity types: 13
+Fields: 602
+Searchable field index entries: 469
+Entity aliases: 42
+Actions: 0
+Functions: 0
