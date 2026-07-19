@@ -120,13 +120,20 @@ const ChatPage: React.FC = () => {
       // Pre-add a loading message
       setMessages((prev) => [...prev, { id: assistantMsgId, role: 'assistant', content: '...', timestamp: new Date() }]);
 
+      // Keep a constant reference to the original placeholder ID
+      const initialPlaceholderId = assistantMsgId;
+
       await streamMessage(text, (partialResponse) => {
         lastResponse = partialResponse;
         
         // Update the assistant message in place
-        setMessages((prev) => prev.map(m => m.id === assistantMsgId ? partialResponse.message : m));
-        // Track the real backend ID for subsequent updates
-        assistantMsgId = partialResponse.message.id;
+        // We match against either the original placeholder ID or the new backend ID
+        // because React state updates might be batched/delayed.
+        setMessages((prev) => prev.map(m => 
+          (m.id === initialPlaceholderId || m.id === partialResponse.message.id) 
+            ? partialResponse.message 
+            : m
+        ));
         
         setExecutionSteps(partialResponse.executionSteps);
         setWorkflowSteps(partialResponse.workflowSteps);

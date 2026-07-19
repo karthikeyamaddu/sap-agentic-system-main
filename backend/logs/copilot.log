@@ -136,3 +136,36 @@ requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://y
 2026-07-19 22:30:47,303 | INFO | agents.formatter | [a06b3bb4-b551-4922-b80b-c7f5d2cce40b] Generation complete in 6643.1ms (tokens: 6037).
 2026-07-19 22:30:47,303 | INFO | agents.formatter | [a06b3bb4-b551-4922-b80b-c7f5d2cce40b] Formatting complete in 6644.4ms. Generated 2 sections.
 2026-07-19 22:30:47,304 | INFO | EnterpriseCopilot | [a06b3bb4-b551-4922-b80b-c7f5d2cce40b] Copilot stream completed.
+2026-07-19 22:39:34,984 | INFO | llm.factory | LLMFactory: created provider=gemini model=gemini-2.5-flash
+2026-07-19 22:39:35,036 | INFO | sap_tools.registry | Loading registry from D:\project-1-agentic-yash\backend\sap_explorer\output\sales\entity_registry.json
+2026-07-19 22:39:35,036 | INFO | sap_tools.registry | Registry loaded: 6 entities, 30 alias keys, 0 indexed fields.
+2026-07-19 22:39:35,037 | INFO | sap_tools.registry | Loading registry from D:\project-1-agentic-yash\backend\sap_explorer\output\sales\entity_registry.json
+2026-07-19 22:39:35,039 | INFO | sap_tools.registry | Registry loaded: 6 entities, 30 alias keys, 0 indexed fields.
+2026-07-19 22:39:35,040 | INFO | sap_tools.registry | Loading registry from D:\project-1-agentic-yash\backend\sap_explorer\output\purchase\entity_registry.json
+2026-07-19 22:39:35,044 | INFO | sap_tools.registry | Registry loaded: 13 entities, 128 alias keys, 469 indexed fields.
+2026-07-19 22:39:35,045 | INFO | sap_tools.registry | Loading registry from D:\project-1-agentic-yash\backend\sap_explorer\output\purchase\entity_registry.json
+2026-07-19 22:39:35,049 | INFO | sap_tools.registry | Registry loaded: 13 entities, 128 alias keys, 469 indexed fields.
+2026-07-19 22:39:35,050 | INFO | EnterpriseCopilot | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Copilot stream started. Prompt: 'Show me the top sales orders'
+2026-07-19 22:39:35,050 | INFO | GraphRuntime | Compiling GraphRuntime...
+2026-07-19 22:39:35,062 | INFO | GraphRuntime | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Graph executing Supervisor node
+2026-07-19 22:39:35,063 | INFO | agents.supervisor | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Starting planning and classification phase.
+2026-07-19 22:39:38,126 | INFO | llm.providers.gemini | GeminiProvider.generate_json: model=gemini-2.5-flash request_id=1471ef8b-7c83-4dc2-8cd7-04f46c34e039 finish=stop tokens=885 latency_ms=3062.4
+2026-07-19 22:39:38,126 | INFO | agents.supervisor | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] JSON Generation complete in 3062.9ms (tokens: 885).
+2026-07-19 22:39:38,126 | INFO | agents.supervisor | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Planning complete in 3063.8ms. Type: SAP_QUERY, Agents: ('planner', 'sap_agent', 'formatter')
+2026-07-19 22:39:38,127 | INFO | GraphRuntime | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Graph executing Planner node
+2026-07-19 22:39:38,128 | INFO | agents.planner | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Starting planning phase to build ExecutionWorkflow.
+2026-07-19 22:39:41,061 | INFO | llm.providers.gemini | GeminiProvider.generate_json: model=gemini-2.5-flash request_id=1471ef8b-7c83-4dc2-8cd7-04f46c34e039 finish=stop tokens=2508 latency_ms=2933.7
+2026-07-19 22:39:41,063 | INFO | agents.planner | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] JSON Generation complete in 2934.1ms (tokens: 2508).
+2026-07-19 22:39:41,063 | INFO | agents.planner | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Workflow planning complete in 2935.0ms. Steps: 1, Complexity: LOW
+2026-07-19 22:39:41,064 | INFO | GraphRuntime | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Graph executing SAP node
+2026-07-19 22:39:41,064 | INFO | agents.sap_agent | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] SAPAgent starting execution of 1 steps.
+2026-07-19 22:39:41,064 | INFO | agents.sap_agent | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Executing step step_1: sales_order_tool (list_orders)
+2026-07-19 22:39:41,064 | INFO | sap_tools.sales_tools | list_orders: sold_to_party=None org=None top=5 skip=0
+2026-07-19 22:39:42,676 | INFO | sap_tools.base | SAP GET SalesOrder -> 200  (1610.9 ms)  entity=SalesOrder  request_id=None
+2026-07-19 22:39:42,676 | INFO | agents.sap_agent | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Execution completed. Success: 1, Fail: 0.
+2026-07-19 22:39:42,677 | INFO | GraphRuntime | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Graph executing Formatter node
+2026-07-19 22:39:42,678 | INFO | agents.formatter | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] FormatterAgent starting execution (format: MARKDOWN).
+2026-07-19 22:39:45,559 | INFO | llm.providers.gemini | GeminiProvider.generate: model=gemini-2.5-flash request_id=1471ef8b-7c83-4dc2-8cd7-04f46c34e039 finish=stop tokens=5325 latency_ms=2880.7
+2026-07-19 22:39:45,559 | INFO | agents.formatter | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Generation complete in 2881.2ms (tokens: 5325).
+2026-07-19 22:39:45,560 | INFO | agents.formatter | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Formatting complete in 2882.1ms. Generated 2 sections.
+2026-07-19 22:39:45,561 | INFO | EnterpriseCopilot | [1471ef8b-7c83-4dc2-8cd7-04f46c34e039] Copilot stream completed.
